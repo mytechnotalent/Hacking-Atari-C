@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">Yes or no</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 7: Asking Questions: if, else and Comparing Numbers</text>
+<rect x="40" y="130" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="170" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="170" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">In the brackets stands a question. If the answer is</text>
+<text x="105" y="211.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">yes, the next line runs. If it is no, the line behind</text>
+<text x="105" y="253.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">else runs. Never both.</text>
+<rect x="40" y="291" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="331" font-family="'Courier New',monospace" font-size="32" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="331" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">else is optional. If there is nothing to do for no,</text>
+<text x="105" y="372.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">leave it out.</text>
+<rect x="40" y="410" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="450" font-family="'Courier New',monospace" font-size="32" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="450" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">If more than one line belongs to a question, put {</text>
+<text x="105" y="491.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">and } around them. Such a group of lines is a block.</text>
+<rect x="40" y="529" width="1120" height="159" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="567" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve"><tspan fill="#00d4ff">if</tspan> (g_lives == 0)</text>
+<text x="60" y="600.8" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">    g_is_over = 1;</text>
+<text x="60" y="634.6" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve"><tspan fill="#00d4ff">else</tspan></text>
+<text x="60" y="668.4" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">    g_is_over = 0;</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 07</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">02</text>
+</svg>

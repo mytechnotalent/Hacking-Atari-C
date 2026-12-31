@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">A hit!</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 65: Shots: Blast, Spit and Three Hits</text>
+<rect x="40" y="130" width="1120" height="130" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="165" font-family="'Courier New',monospace" font-size="28" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="165" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">The first line needs no reach: gap is the shot row minus the</text>
+<text x="105" y="201.4" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">eel row. If the shot is higher than the eel, the number is</text>
+<text x="105" y="237.8" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">below 0, wraps around, and is too big.</text>
+<rect x="40" y="272" width="1120" height="94" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="307" font-family="'Courier New',monospace" font-size="28" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="307" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">if (--g_eel_health) does two things in one line: subtract 1,</text>
+<text x="105" y="343.4" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">then ask if something is left. If yes, the eel is only hurt.</text>
+<rect x="40" y="378" width="1120" height="367" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="413.986" font-family="'Courier New',monospace" font-size="23.986" fill="#c0c0c0" xml:space="preserve"><tspan fill="#00d4ff">static</tspan> <tspan fill="#00d4ff">void</tspan> CheckBlast(<tspan fill="#00d4ff">void</tspan>) {</text>
+<text x="60" y="445.168" font-family="'Courier New',monospace" font-size="23.986" fill="#c0c0c0" xml:space="preserve">    <tspan fill="#00d4ff">unsigned</tspan> <tspan fill="#00d4ff">char</tspan> gap = g_shot_ys[SHOT_BLAST] - g_eel_y;</text>
+<text x="60" y="476.35" font-family="'Courier New',monospace" font-size="23.986" fill="#c0c0c0" xml:space="preserve">    <tspan fill="#00d4ff">if</tspan> (gap &gt; HIT_ROWS)</text>
+<text x="60" y="507.531" font-family="'Courier New',monospace" font-size="23.986" fill="#c0c0c0" xml:space="preserve">        <tspan fill="#00d4ff">return</tspan>;</text>
+<text x="60" y="538.713" font-family="'Courier New',monospace" font-size="23.986" fill="#c0c0c0" xml:space="preserve">    gap = g_shot_xs[SHOT_BLAST] + HIT_LEFT;</text>
+<text x="60" y="569.895" font-family="'Courier New',monospace" font-size="23.986" fill="#c0c0c0" xml:space="preserve">    gap -= g_eel_x;</text>
+<text x="60" y="601.077" font-family="'Courier New',monospace" font-size="23.986" fill="#c0c0c0" xml:space="preserve">    <tspan fill="#00d4ff">if</tspan> (gap &gt; HIT_EEL)</text>
+<text x="60" y="632.259" font-family="'Courier New',monospace" font-size="23.986" fill="#c0c0c0" xml:space="preserve">        <tspan fill="#00d4ff">return</tspan>;</text>
+<text x="60" y="663.441" font-family="'Courier New',monospace" font-size="23.986" fill="#c0c0c0" xml:space="preserve">    g_shot_ys[SHOT_BLAST] = ROW_NONE;</text>
+<text x="60" y="694.622" font-family="'Courier New',monospace" font-size="23.986" fill="#c0c0c0" xml:space="preserve">    EelHit();</text>
+<text x="60" y="725.804" font-family="'Courier New',monospace" font-size="23.986" fill="#c0c0c0" xml:space="preserve">}</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 65</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">05</text>
+</svg>

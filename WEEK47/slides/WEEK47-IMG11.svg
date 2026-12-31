@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">Watch It in Stella</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">One step: for (g_lane = 1; g_lane != LANE_COUNT; ++g_lane)</text>
+<rect x="40" y="130" width="1120" height="112" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="160" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">A loop. It begins with g_lane = 1. It goes on while g_lane !=</text>
+<text x="105" y="191.2" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">LANE_COUNT is true, and does ++g_lane after each round. g_lane: Lane</text>
+<text x="105" y="222.4" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">that a function works with.</text>
+<rect x="40" y="254" width="1120" height="49" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="24" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">g_lane at $D2 was 0 and is now 1.</text>
+<rect x="40" y="315" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="345" font-family="'Courier New',monospace" font-size="24" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="345" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">The beam is in line 230 after the vertical sync, in the dark part at</text>
+<text x="105" y="376.2" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">the left.</text>
+<rect x="40" y="407" width="1120" height="311" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="435.953" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve"><tspan fill="#00ff41" font-weight="bold">PS&gt;</tspan> .\book\build_chapter.ps1 47 -Step</text>
+<text x="60" y="457.992" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve"></text>
+<text x="60" y="480.03" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve"><tspan fill="#00ff41" font-weight="bold">&gt;</tspan> stepWhile pc!=f66d      frame 62  line 230  cycle 17</text>
+<text x="60" y="502.069" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">F661  lda #$01</text>
+<text x="60" y="524.108" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">F663  sta g_lane</text>
+<text x="60" y="546.147" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">F666  lda g_lane</text>
+<text x="60" y="568.185" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">F669  cmp #$07</text>
+<text x="60" y="590.224" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">F66B  beq $f67b</text>
+<text x="60" y="612.263" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">A=01  X=01  Y=00  SP=F9  PC=F66D</text>
+<text x="60" y="634.302" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">$80  50 F0 B8 F0 C0 F0 88 F0   A0 F0 50 F0 FF 66 00 00   00 00 00 00 00 00 00 00   00 00 00 00 00 00 00 00</text>
+<text x="60" y="656.34" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">$A0  00 00 00 00 00 F0 00 00   00 00 00 00 00 8B 00 BF   00 00 00 00 00 00 00 00   00 00 00 00 00 00 00 3D</text>
+<text x="60" y="678.379" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">$C0  00 00 00 00 00 03 00 00   00 00 C3 00 00 00 00 10   00 00*01 0C 00 00 00 00   00 00 00 00 00 00 00 00</text>
+<text x="60" y="700.418" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">$E0  00 00 00 00 00 00 00 00   00 00 00 00 00 0A 18 00   BB F6 1B F7 66 F7 CE F2   06 F5 EF F2 5E F3 A0 F2</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 47</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">11</text>
+</svg>

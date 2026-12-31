@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">A shot is a small thing</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 65: Shots: Blast, Spit and Three Hits</text>
+<rect x="40" y="130" width="1120" height="67" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="155" font-family="'Courier New',monospace" font-size="20" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="155" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">A shot has a column, a row and a direction. There are two of them, so each table has</text>
+<text x="105" y="181" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">two places. Shot 0 is the blast of the keeper, and shot 1 is the spit of the eel.</text>
+<rect x="40" y="209" width="1120" height="67" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="234" font-family="'Courier New',monospace" font-size="20" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="234" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">A shot that does not exist has the row 200. That is below the screen, so the kernel</text>
+<text x="105" y="260" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">never draws it. And the program can ask: is there a shot?</text>
+<rect x="40" y="288" width="1120" height="67" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="313" font-family="'Courier New',monospace" font-size="20" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="313" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">The first question makes sure that each one has only one shot in the air. That is not</text>
+<text x="105" y="339" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">only for the TIA. It is a rule of the game: if you miss, you must wait.</text>
+<rect x="40" y="367" width="1120" height="378" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="397.154" font-family="'Courier New',monospace" font-size="18.1538" fill="#c0c0c0" xml:space="preserve"><tspan fill="#00d4ff">void</tspan> __fastcall__ ShotFire(<tspan fill="#00d4ff">unsigned</tspan> <tspan fill="#00d4ff">char</tspan> shot) {</text>
+<text x="60" y="420.754" font-family="'Courier New',monospace" font-size="18.1538" fill="#c0c0c0" xml:space="preserve">    <tspan fill="#00d4ff">if</tspan> (g_shot_ys[shot] != ROW_NONE)</text>
+<text x="60" y="444.354" font-family="'Courier New',monospace" font-size="18.1538" fill="#c0c0c0" xml:space="preserve">        <tspan fill="#00d4ff">return</tspan>;</text>
+<text x="60" y="467.954" font-family="'Courier New',monospace" font-size="18.1538" fill="#c0c0c0" xml:space="preserve">    <tspan fill="#00d4ff">if</tspan> (shot == SHOT_BLAST) {</text>
+<text x="60" y="491.554" font-family="'Courier New',monospace" font-size="18.1538" fill="#c0c0c0" xml:space="preserve">        g_shot_xs[SHOT_BLAST] = g_keeper_x;</text>
+<text x="60" y="515.154" font-family="'Courier New',monospace" font-size="18.1538" fill="#c0c0c0" xml:space="preserve">        g_shot_ys[SHOT_BLAST] = g_keeper_y + MUZZLE_ROW;</text>
+<text x="60" y="538.754" font-family="'Courier New',monospace" font-size="18.1538" fill="#c0c0c0" xml:space="preserve">        g_lefts[SHOT_BLAST] = g_keeper_faces_left;</text>
+<text x="60" y="562.354" font-family="'Courier New',monospace" font-size="18.1538" fill="#c0c0c0" xml:space="preserve">        SoundPlay(SOUND_BLAST);</text>
+<text x="60" y="585.954" font-family="'Courier New',monospace" font-size="18.1538" fill="#c0c0c0" xml:space="preserve">        <tspan fill="#00d4ff">return</tspan>;</text>
+<text x="60" y="609.554" font-family="'Courier New',monospace" font-size="18.1538" fill="#c0c0c0" xml:space="preserve">    }</text>
+<text x="60" y="633.154" font-family="'Courier New',monospace" font-size="18.1538" fill="#c0c0c0" xml:space="preserve">    g_shot_xs[SHOT_SPIT] = g_eel_x;</text>
+<text x="60" y="656.754" font-family="'Courier New',monospace" font-size="18.1538" fill="#c0c0c0" xml:space="preserve">    g_shot_ys[SHOT_SPIT] = g_eel_y + MUZZLE_ROW;</text>
+<text x="60" y="680.354" font-family="'Courier New',monospace" font-size="18.1538" fill="#c0c0c0" xml:space="preserve">    g_lefts[SHOT_SPIT] = g_eel_left;</text>
+<text x="60" y="703.954" font-family="'Courier New',monospace" font-size="18.1538" fill="#c0c0c0" xml:space="preserve">    SoundPlay(SOUND_SPIT);</text>
+<text x="60" y="727.554" font-family="'Courier New',monospace" font-size="18.1538" fill="#c0c0c0" xml:space="preserve">}</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 65</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">03</text>
+</svg>

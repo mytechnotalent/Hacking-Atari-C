@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">Watch It in Stella</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">One step: g_lane_parts[lane] += g_speeds[lane];</text>
+<rect x="40" y="130" width="1120" height="112" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="160" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">Adds g_speeds[lane] to g_lane_parts[lane]. g_lane_parts: Part of a</text>
+<text x="105" y="191.2" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">pixel that each lane has moved, in 1/256. g_speeds: Speed of each lane,</text>
+<text x="105" y="222.4" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">in 1/256 pixels in a frame.</text>
+<rect x="40" y="254" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="24" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">sreg at $9C was 0 and is now 196. ptr1 at $A2 was 188 and is now 0.</text>
+<text x="105" y="315.2" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">g_lane_parts at $C4 was 0 and is now 135.</text>
+<rect x="40" y="346" width="1120" height="49" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="376" font-family="'Courier New',monospace" font-size="24" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="376" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">The beam is in line 236 after the vertical sync, at pixel 10.</text>
+<rect x="40" y="407" width="1120" height="338" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="430.502" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve"><tspan fill="#00ff41" font-weight="bold">PS&gt;</tspan> .\book\build_chapter.ps1 31 -Step</text>
+<text x="60" y="445.454" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve"></text>
+<text x="60" y="460.407" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve"><tspan fill="#00ff41" font-weight="bold">&gt;</tspan> stepWhile pc!=f2a2      frame 63  line 236  cycle 26</text>
+<text x="60" y="475.359" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve">F27C  lda #$c4</text>
+<text x="60" y="490.311" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve">F27E  ldx #$00</text>
+<text x="60" y="505.264" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve">F280  clc</text>
+<text x="60" y="520.216" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve">F281  adc g_fill_set+1</text>
+<text x="60" y="535.168" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve">F284  bcc $f287</text>
+<text x="60" y="550.121" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve">F287  sta sreg</text>
+<text x="60" y="565.073" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve">F289  stx $9d</text>
+<text x="60" y="580.026" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve">F28B  sta ptr1</text>
+<text x="60" y="594.978" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve">F28D  stx $a3</text>
+<text x="60" y="609.93" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve">F28F  ldy #$00</text>
+<text x="60" y="624.883" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve">F291  lda (ptr1),y</text>
+<text x="60" y="639.835" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve">F293  sta ptr1</text>
+<text x="60" y="654.788" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve">... and 6 more instructions</text>
+<text x="60" y="669.74" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve">A=87  X=00  Y=00  SP=FB  PC=F2A2</text>
+<text x="60" y="684.692" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve">$80  00 F0 00 F0 00 F0 00 F0   58 F0 18 F0 FF 3C 00 00   08 90 4C 07 08 4C F8 44   F8 C4 F0 00*C4 00 00 00</text>
+<text x="60" y="699.645" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve">$A0  00 00*00 00 B4 00 00 00   00 00 00 00 00 00 00 00   00 00 00 00 02 00 00 00   00 00 00 00 53 00 00 00</text>
+<text x="60" y="714.597" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve">$C0  00 00 00 00*87 00 00 00   00 00 00 00 01 15 00 00   00 3E A7 00 00 00 00 03   00 00 00 00 D5 00 15 17</text>
+<text x="60" y="729.549" font-family="'Courier New',monospace" font-size="11.5018" fill="#c0c0c0" xml:space="preserve">$E0  FF 10 00 0C 00 00 00 00   00 00 00 00 02 00 BC 00   11 F6 11 F6 11 F6 BC 53   5B F2 6F F3 80 F3 B4 F1</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 31</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">11</text>
+</svg>

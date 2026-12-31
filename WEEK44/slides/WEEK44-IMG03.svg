@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">The plan</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 44: Sky Swarm 1: Your Ship</text>
+<rect x="40" y="130" width="1120" height="33" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="150" font-family="'Courier New',monospace" font-size="16" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="150" font-family="'Courier New',monospace" font-size="16" fill="#c0c0c0" xml:space="preserve">The ship flies to the left and to the right, at the bottom.</text>
+<rect x="40" y="175" width="1120" height="33" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="195" font-family="'Courier New',monospace" font-size="16" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="195" font-family="'Courier New',monospace" font-size="16" fill="#c0c0c0" xml:space="preserve">The button shoots. Only one shot can be in the air.</text>
+<rect x="40" y="220" width="1120" height="33" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="240" font-family="'Courier New',monospace" font-size="16" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="240" font-family="'Courier New',monospace" font-size="16" fill="#c0c0c0" xml:space="preserve">The swarm marches sideways. At the edge it comes down, and it turns around.</text>
+<rect x="40" y="265" width="1120" height="33" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="285" font-family="'Courier New',monospace" font-size="16" fill="#00ff41" xml:space="preserve">4</text>
+<text x="105" y="285" font-family="'Courier New',monospace" font-size="16" fill="#c0c0c0" xml:space="preserve">The fewer there are, the faster they get.</text>
+<rect x="40" y="310" width="1120" height="33" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="330" font-family="'Courier New',monospace" font-size="16" fill="#00d4ff" xml:space="preserve">5</text>
+<text x="105" y="330" font-family="'Courier New',monospace" font-size="16" fill="#c0c0c0" xml:space="preserve">If one of them reaches the ground, the game is over.</text>
+<rect x="40" y="355" width="1120" height="33" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="375" font-family="'Courier New',monospace" font-size="16" fill="#ffaa00" xml:space="preserve">6</text>
+<text x="105" y="375" font-family="'Courier New',monospace" font-size="16" fill="#c0c0c0" xml:space="preserve">Now and then a red saucer flies across the top. It is worth a lot.</text>
+<rect x="40" y="400" width="1120" height="345" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="434.448" font-family="'Courier New',monospace" font-size="22.4476" fill="#c0c0c0" xml:space="preserve">Week  What comes in</text>
+<text x="60" y="463.629" font-family="'Courier New',monospace" font-size="22.4476" fill="#c0c0c0" xml:space="preserve">44    The ship</text>
+<text x="60" y="492.811" font-family="'Courier New',monospace" font-size="22.4476" fill="#c0c0c0" xml:space="preserve">45    The shot</text>
+<text x="60" y="521.993" font-family="'Courier New',monospace" font-size="22.4476" fill="#c0c0c0" xml:space="preserve">46    One enemy</text>
+<text x="60" y="551.175" font-family="'Courier New',monospace" font-size="22.4476" fill="#c0c0c0" xml:space="preserve">47    The whole swarm, 18 at once</text>
+<text x="60" y="580.357" font-family="'Courier New',monospace" font-size="22.4476" fill="#c0c0c0" xml:space="preserve">48    The march</text>
+<text x="60" y="609.538" font-family="'Courier New',monospace" font-size="22.4476" fill="#c0c0c0" xml:space="preserve">49    Hits and points</text>
+<text x="60" y="638.72" font-family="'Courier New',monospace" font-size="22.4476" fill="#c0c0c0" xml:space="preserve">50    Bombs</text>
+<text x="60" y="667.902" font-family="'Courier New',monospace" font-size="22.4476" fill="#c0c0c0" xml:space="preserve">51    Three lives</text>
+<text x="60" y="697.084" font-family="'Courier New',monospace" font-size="22.4476" fill="#c0c0c0" xml:space="preserve">52    The saucer</text>
+<text x="60" y="726.266" font-family="'Courier New',monospace" font-size="22.4476" fill="#c0c0c0" xml:space="preserve">53    Waves: the finished game</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 44</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">03</text>
+</svg>

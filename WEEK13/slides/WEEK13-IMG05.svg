@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">From text to cartridge</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 13: More Than One File: Headers, Modules and the Linker</text>
+<rect x="40" y="130" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="170" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="170" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">The linker gives every piece its address, and fills</text>
+<text x="105" y="211.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">the rest of the 4,096 bytes. It also adds a small</text>
+<text x="105" y="253.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">piece that you never wrote, the startup code.</text>
+<rect x="40" y="291" width="1120" height="66" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="331" font-family="'Courier New',monospace" font-size="32" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="331" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">To turn text into a cartridge is called building.</text>
+<rect x="40" y="369" width="1120" height="125" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="407" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">main.c   --&gt; compiler --&gt; main.o   --+</text>
+<text x="60" y="440.8" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">                                     +--&gt; linker --&gt; main.bin</text>
+<text x="60" y="474.6" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">player.c --&gt; compiler --&gt; player.o --+</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 13</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">05</text>
+</svg>

@@ -1,0 +1,1531 @@
+{
+ "first": {
+  "say": "From the beginning. Nobody touches the joystick.",
+  "frames": 3
+ },
+ "19": [
+  {
+   "say": "Let the sprite be at the right edge.",
+   "from": "Move",
+   "set": {
+    "g_x": 152
+   }
+  }
+ ],
+ "20": [
+  {
+   "say": "Hold the joystick to the left and up.",
+   "from": "MoveSideways",
+   "hold": "up and left"
+  },
+  {
+   "say": "Hold the joystick to the right and down.",
+   "from": "MoveSideways",
+   "hold": "down and right"
+  }
+ ],
+ "21": [
+  {
+   "say": "Let the digit be 9, one frame before the next second.",
+   "from": "Count",
+   "set": {
+    "g_digit": 9,
+    "g_wait": 0
+   }
+  }
+ ],
+ "24": [
+  {
+   "say": "Press the button.",
+   "from": "Update",
+   "hold": "button"
+  }
+ ],
+ "25": [
+  {
+   "say": "Press the button. The player has no points.",
+   "from": "CheckButton",
+   "hold": "button",
+   "set": {
+    "g_button": 128
+   }
+  },
+  {
+   "say": "Press the button. The player has 99 points.",
+   "from": "CheckButton",
+   "hold": "button",
+   "set": {
+    "g_score": 153,
+    "g_button": 128
+   }
+  },
+  {
+   "say": "Press the button. The player has 9,999 points.",
+   "from": "CheckButton",
+   "hold": "button",
+   "set": {
+    "g_score": 153,
+    "g_score+1": 153,
+    "g_button": 128
+   }
+  }
+ ],
+ "26": [
+  {
+   "say": "Hold the joystick up.",
+   "from": "CheckJoystick",
+   "hold": "up",
+   "frames": 30
+  }
+ ],
+ "27": [
+  {
+   "say": "Press the button.",
+   "from": "CheckButton",
+   "hold": "button",
+   "frames": 40,
+   "set": {
+    "g_button": 128
+   }
+  }
+ ],
+ "28": [
+  {
+   "say": "Hold the button on the title screen.",
+   "hold": "button",
+   "from": "ScreenShow",
+   "frames": 63
+  },
+  {
+   "say": "Let the title be there for a while.",
+   "from": "IsStarted",
+   "frames": 3,
+   "set": {
+    "g_ready": 0,
+    "g_time": 32
+   }
+  }
+ ],
+ "29": [
+  {
+   "say": "Press the button on the title screen. The game begins.",
+   "before": "button",
+   "from": "StartGame",
+   "frames": 4
+  },
+  {
+   "say": "Hold the reset switch.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "hold": "reset",
+   "frames": 3,
+   "set": {
+    "g_ready": 0
+   }
+  }
+ ],
+ "30": [
+  {
+   "say": "Press the button on the title screen. The game begins.",
+   "before": "button",
+   "from": "StartGame",
+   "frames": 10
+  }
+ ],
+ "31": [
+  {
+   "say": "Let things leave the screen at both sides.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 3,
+   "set": {
+    "g_ready": 0,
+    "g_fill_lane": 7,
+    "g_lane_xs": 159,
+    "g_lane_xs+1": 0,
+    "g_lane_parts": 255,
+    "g_lane_parts+1": 255
+   }
+  }
+ ],
+ "32": [
+  {
+   "say": "Hold the joystick to the left and up.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "hold": "up and left",
+   "frames": 3,
+   "set": {
+    "g_ready": 0
+   }
+  },
+  {
+   "say": "Hold the joystick to the right and down, in the middle of the sky.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "hold": "down and right",
+   "frames": 3,
+   "set": {
+    "g_ready": 0,
+    "g_catcher_lane": 3
+   }
+  }
+ ],
+ "33": [
+  {
+   "say": "Put the catcher onto a star.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 3,
+   "touch": {
+    "CXPPMM": 128
+   },
+   "set": {
+    "g_ready": 0,
+    "g_fill_lane": 7,
+    "g_catcher_lane": 3,
+    "g_catcher_x": 76,
+    "g_lane_kinds+3": 1,
+    "g_lane_xs+3": 76
+   }
+  },
+  {
+   "say": "Put the catcher onto the last star.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 6,
+   "touch": {
+    "CXPPMM": 128
+   },
+   "set": {
+    "g_ready": 0,
+    "g_fill_lane": 7,
+    "g_stars": 1,
+    "g_catcher_lane": 3,
+    "g_catcher_x": 140,
+    "g_lane_kinds+3": 1,
+    "g_lane_xs+3": 140
+   }
+  },
+  {
+   "say": "Put the catcher onto a rock.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 3,
+   "touch": {
+    "CXPPMM": 128
+   },
+   "set": {
+    "g_ready": 0,
+    "g_fill_lane": 7,
+    "g_catcher_lane": 3,
+    "g_catcher_x": 76,
+    "g_lane_kinds+3": 2,
+    "g_lane_xs+3": 76
+   }
+  },
+  {
+   "say": "The hit catcher is nearly gone.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 3,
+   "set": {
+    "g_ready": 0,
+    "g_hit": 1
+   }
+  },
+  {
+   "say": "Take the last star with 990 points. There is one more life.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 3,
+   "touch": {
+    "CXPPMM": 128
+   },
+   "set": {
+    "g_ready": 0,
+    "g_fill_lane": 7,
+    "g_catcher_lane": 3,
+    "g_catcher_x": 76,
+    "g_lane_kinds+3": 1,
+    "g_lane_xs+3": 76,
+    "g_score": 153
+   }
+  },
+  {
+   "say": "The last life is gone.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 5,
+   "set": {
+    "g_ready": 0,
+    "g_hit": 1,
+    "g_lives": 0
+   }
+  },
+  {
+   "say": "The score goes over 1000. There is one more life.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 3,
+   "touch": {
+    "CXPPMM": 128
+   },
+   "set": {
+    "g_ready": 0,
+    "g_fill_lane": 7,
+    "g_catcher_lane": 3,
+    "g_catcher_x": 76,
+    "g_lane_kinds+3": 1,
+    "g_lane_xs+3": 76,
+    "g_score": 149,
+    "g_score+1": 9
+   }
+  },
+  {
+   "say": "Put the catcher onto a star with 9,999 points.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 3,
+   "touch": {
+    "CXPPMM": 128
+   },
+   "set": {
+    "g_ready": 0,
+    "g_fill_lane": 7,
+    "g_catcher_lane": 3,
+    "g_catcher_x": 76,
+    "g_lane_kinds+3": 1,
+    "g_lane_xs+3": 76,
+    "g_score": 153,
+    "g_score+1": 153
+   }
+  }
+ ],
+ "34": [
+  {
+   "say": "All stars are taken. The next level begins.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 5,
+   "set": {
+    "g_ready": 0,
+    "g_stars": 0
+   }
+  },
+  {
+   "say": "Let the time come to a step of the rocks.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 3,
+   "set": {
+    "g_ready": 0,
+    "g_time": 31,
+    "g_fill_lane": 7,
+    "g_stars": 3
+   }
+  },
+  {
+   "say": "Go to level 12.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 12,
+   "set": {
+    "g_ready": 0,
+    "g_stars": 0,
+    "g_level": 17
+   }
+  }
+ ],
+ "35": [
+  {
+   "say": "Press the button on the title screen. The game begins.",
+   "before": "button",
+   "from": "StartGame",
+   "frames": 4
+  },
+  {
+   "say": "Hold the reset switch.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "hold": "reset",
+   "frames": 3,
+   "set": {
+    "g_ready": 0
+   }
+  }
+ ],
+ "36": [
+  {
+   "say": "Press the button on the title screen. The game begins.",
+   "before": "button",
+   "from": "StartGame",
+   "frames": 4
+  },
+  {
+   "say": "Go up over the top edge of the maze.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "hold": "up",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_runner_y": 0
+   }
+  },
+  {
+   "say": "Go left over the edge.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "hold": "left",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_runner_x": 0
+   }
+  },
+  {
+   "say": "Hold the joystick to the right.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "hold": "right",
+   "frames": 3,
+   "set": {
+    "g_ready": 0
+   }
+  },
+  {
+   "say": "Hold the joystick up.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "hold": "up",
+   "frames": 3,
+   "set": {
+    "g_ready": 0
+   }
+  }
+ ],
+ "37": [
+  {
+   "say": "Hold the joystick to the right.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "hold": "right",
+   "frames": 4,
+   "set": {
+    "g_ready": 0
+   }
+  },
+  {
+   "say": "Be between two cells, and hold the joystick up.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "hold": "up",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_runner_x": 75
+   }
+  },
+  {
+   "say": "Go through the tunnel on the left side.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_runner_x": 0,
+    "g_runner_y": 40,
+    "g_runner_way": 3
+   }
+  },
+  {
+   "say": "Go through the tunnel on the right side.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "hold": "right",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_runner_x": 159,
+    "g_runner_y": 40,
+    "g_runner_way": 1
+   }
+  }
+ ],
+ "38": [
+  {
+   "say": "Press the button on the title screen. The game begins.",
+   "before": "button",
+   "from": "StartGame",
+   "frames": 12
+  },
+  {
+   "say": "Put a coin onto the runner.",
+   "before": "button",
+   "from": "StartGame then KernelPlace",
+   "frames": 6,
+   "touch": {
+    "CXM0P": 64
+   },
+   "set": {
+    "g_ready": 0,
+    "g_coin_x": 75,
+    "g_coin_y": 75,
+    "g_coins": 5
+   }
+  },
+  {
+   "say": "Put the diamond onto the runner.",
+   "before": "button",
+   "from": "StartGame then KernelPlace",
+   "frames": 6,
+   "touch": {
+    "CXM0P": 64
+   },
+   "set": {
+    "g_ready": 0,
+    "g_coin_x": 73,
+    "g_coin_y": 75,
+    "g_coins": 1
+   }
+  },
+  {
+   "say": "Let the program look for a place for the next coin.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 30,
+   "set": {
+    "g_ready": 0,
+    "g_coin_y": 200
+   }
+  },
+  {
+   "say": "Only the diamond is left.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 3,
+   "set": {
+    "g_ready": 0,
+    "g_coins": 1
+   }
+  }
+ ],
+ "39": [
+  {
+   "say": "Press the button on the title screen. The game begins.",
+   "before": "button",
+   "from": "StartGame",
+   "frames": 6
+  }
+ ],
+ "40": [
+  {
+   "say": "Press the button on the title screen. The game begins.",
+   "before": "button",
+   "from": "StartGame",
+   "frames": 8
+  },
+  {
+   "say": "Put the guard to the right of the runner and below it.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 6,
+   "set": {
+    "g_ready": 0,
+    "g_guard_x": 120,
+    "g_guard_y": 80,
+    "g_runner_x": 72,
+    "g_runner_y": 40
+   }
+  },
+  {
+   "say": "Put the guard onto the runner.",
+   "before": "button",
+   "from": "StartGame then KernelPlace",
+   "frames": 4,
+   "touch": {
+    "CXPPMM": 128
+   },
+   "set": {
+    "g_ready": 0,
+    "g_guard_x": 72,
+    "g_guard_y": 72
+   }
+  },
+  {
+   "say": "The caught runner is nearly gone.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_caught": 1
+   }
+  },
+  {
+   "say": "The last life is gone.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 5,
+   "set": {
+    "g_ready": 0,
+    "g_caught": 1,
+    "g_lives": 0
+   }
+  }
+ ],
+ "41": [
+  {
+   "say": "Let the second guard go to the coin.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 6,
+   "set": {
+    "g_ready": 0,
+    "g_time": 128,
+    "g_coin_y": 43,
+    "g_coin_x": 43
+   }
+  },
+  {
+   "say": "Put both guards to the right of the runner and below it.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 6,
+   "set": {
+    "g_ready": 0,
+    "g_xs": 120,
+    "g_xs+1": 120,
+    "g_ys": 80,
+    "g_ys+1": 80,
+    "g_runner_x": 72,
+    "g_runner_y": 40
+   }
+  }
+ ],
+ "42": [
+  {
+   "say": "Put a magic coin onto the runner.",
+   "before": "button",
+   "from": "StartGame then KernelPlace",
+   "frames": 5,
+   "touch": {
+    "CXM0P": 64
+   },
+   "set": {
+    "g_ready": 0,
+    "g_coin_x": 75,
+    "g_coin_y": 75,
+    "g_coins": 6
+   }
+  },
+  {
+   "say": "Touch a guard that is afraid.",
+   "before": "button",
+   "from": "StartGame then FrameBegin",
+   "frames": 4,
+   "touch": {
+    "CXPPMM": 128
+   },
+   "set": {
+    "g_ready": 0,
+    "g_fear": 100,
+    "g_xs": 72,
+    "g_ys": 72,
+    "g_xs+1": 72,
+    "g_ys+1": 72
+   }
+  },
+  {
+   "say": "Let the fear come to its end.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 6,
+   "set": {
+    "g_ready": 0,
+    "g_fear": 40,
+    "g_time": 7
+   }
+  },
+  {
+   "say": "Only the diamond is left.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 3,
+   "set": {
+    "g_ready": 0,
+    "g_coins": 1
+   }
+  },
+  {
+   "say": "Six coins are left. The next one is magic.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 3,
+   "set": {
+    "g_ready": 0,
+    "g_coins": 6
+   }
+  }
+ ],
+ "43": [
+  {
+   "say": "Let the score show again.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 4,
+   "set": {
+    "g_ready": 0
+   }
+  },
+  {
+   "say": "All coins are taken. The next level begins.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 5,
+   "set": {
+    "g_ready": 0,
+    "g_coins": 0
+   }
+  },
+  {
+   "say": "Let the guards be fast.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 6,
+   "set": {
+    "g_ready": 0,
+    "g_level": 9,
+    "g_hurry": 250
+   }
+  },
+  {
+   "say": "Go to level 8. After six mazes, the first one comes again.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 5,
+   "set": {
+    "g_ready": 0,
+    "g_coins": 0,
+    "g_level": 7
+   }
+  },
+  {
+   "say": "Put a magic coin onto the runner in level 10.",
+   "before": "button",
+   "from": "StartGame then KernelPlace",
+   "frames": 5,
+   "touch": {
+    "CXM0P": 64
+   },
+   "set": {
+    "g_ready": 0,
+    "g_coin_x": 75,
+    "g_coin_y": 75,
+    "g_coins": 6,
+    "g_level": 16
+   }
+  },
+  {
+   "say": "Let the time come to a step.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 3,
+   "set": {
+    "g_ready": 0,
+    "g_time": 15
+   }
+  }
+ ],
+ "44": [
+  {
+   "say": "Press the button on the title screen. The game begins.",
+   "before": "button",
+   "from": "StartGame",
+   "frames": 4
+  },
+  {
+   "say": "Hold the reset switch.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "hold": "reset",
+   "frames": 3,
+   "set": {
+    "g_ready": 0
+   }
+  },
+  {
+   "say": "Hold the joystick to the left.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "hold": "left",
+   "frames": 3,
+   "set": {
+    "g_ready": 0
+   }
+  },
+  {
+   "say": "Hold the joystick to the right.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "hold": "right",
+   "frames": 3,
+   "set": {
+    "g_ready": 0
+   }
+  }
+ ],
+ "45": [
+  {
+   "say": "Press the button in the game.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "hold": "button",
+   "frames": 4,
+   "set": {
+    "g_ready": 0
+   }
+  },
+  {
+   "say": "Let the shot be near the top.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_shot_y": 5,
+    "g_shot_x": 80
+   }
+  }
+ ],
+ "46": [
+  {
+   "say": "Press the button on the title screen. The game begins.",
+   "before": "button",
+   "from": "StartGame",
+   "frames": 4
+  },
+  {
+   "say": "Let the enemy be at the right edge.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 3,
+   "set": {
+    "g_ready": 0,
+    "g_swarm_x": 145
+   }
+  },
+  {
+   "say": "Let the enemy be at its last column.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 3,
+   "set": {
+    "g_ready": 0,
+    "g_swarm_x": 147
+   }
+  },
+  {
+   "say": "Let the enemy be near the edge.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 3,
+   "set": {
+    "g_ready": 0,
+    "g_swarm_x": 151
+   }
+  }
+ ],
+ "47": [
+  {
+   "say": "Press the button on the title screen. The game begins.",
+   "before": "button",
+   "from": "StartGame",
+   "frames": 4
+  }
+ ],
+ "48": [
+  {
+   "say": "Press the button on the title screen. The game begins.",
+   "before": "button",
+   "from": "StartGame",
+   "frames": 5
+  },
+  {
+   "say": "Let the swarm reach the right edge.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_swarm_x": 90,
+    "g_swarm_wait": 0
+   }
+  },
+  {
+   "say": "Let the swarm reach the left edge.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_swarm_x": 4,
+    "g_swarm_move": 254,
+    "g_swarm_wait": 0
+   }
+  },
+  {
+   "say": "Let the swarm reach the ground.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_sky_gap": 40
+   }
+  }
+ ],
+ "49": [
+  {
+   "say": "Put the shot onto an enemy in the lowest lane.",
+   "before": "button",
+   "from": "StartGame then KernelPlace",
+   "frames": 10,
+   "touch": {
+    "CXM0P": 128
+   },
+   "set": {
+    "g_ready": 0,
+    "g_sky_gap": 0,
+    "g_swarm_x": 40,
+    "g_swarm_wait": 20,
+    "g_shot_x": 43,
+    "g_shot_y": 39,
+    "g_burst": 0
+   }
+  },
+  {
+   "say": "Take the last enemy of the lowest lane.",
+   "before": "button",
+   "from": "StartGame then KernelPlace",
+   "frames": 10,
+   "touch": {
+    "CXM0P": 128
+   },
+   "set": {
+    "g_ready": 0,
+    "g_sky_gap": 0,
+    "g_swarm_x": 40,
+    "g_swarm_wait": 20,
+    "g_shot_x": 43,
+    "g_shot_y": 39,
+    "g_burst": 0,
+    "g_lanes+6": 1
+   }
+  },
+  {
+   "say": "All enemies are gone. The next wave begins.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_swarm_count": 0
+   }
+  }
+ ],
+ "50": [
+  {
+   "say": "Let the random number be right for a bomb.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_random": 64
+   }
+  },
+  {
+   "say": "Let the random number choose no column.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_random": 128
+   }
+  },
+  {
+   "say": "The same, but the lowest enemy of this column is gone.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_random": 64,
+    "g_lanes+6": 6
+   }
+  },
+  {
+   "say": "Let a bomb be near the ground, and the other one high up.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_ys": 86,
+    "g_xs": 20,
+    "g_ys+1": 30,
+    "g_xs+1": 100
+   }
+  },
+  {
+   "say": "Only the second bomb falls.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_ys+1": 30,
+    "g_xs+1": 100
+   }
+  }
+ ],
+ "51": [
+  {
+   "say": "Put a bomb onto the ship.",
+   "before": "button",
+   "from": "StartGame then FrameBegin",
+   "frames": 4,
+   "touch": {
+    "CXP0FB": 64
+   },
+   "set": {
+    "g_ready": 0,
+    "g_ys": 79,
+    "g_xs": 79,
+    "g_ship_x": 76
+   }
+  },
+  {
+   "say": "Let the swarm reach the ground.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_sky_gap": 40
+   }
+  },
+  {
+   "say": "The broken ship is nearly gone.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_ship_broken": 1
+   }
+  },
+  {
+   "say": "The last ship is gone.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 5,
+   "set": {
+    "g_ready": 0,
+    "g_ship_broken": 1,
+    "g_lives": 0
+   }
+  }
+ ],
+ "52": [
+  {
+   "say": "Let the pause of the saucer end.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_pause": 1,
+    "g_wings": 8,
+    "g_swarm_wait": 20
+   }
+  },
+  {
+   "say": "Let the saucer reach the right edge.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 4,
+   "set": {
+    "g_ready": 0,
+    "g_lanes": 1,
+    "g_saucer_x": 147
+   }
+  },
+  {
+   "say": "Put the shot onto the saucer.",
+   "before": "button",
+   "from": "StartGame then KernelPlace",
+   "frames": 4,
+   "touch": {
+    "CXM0P": 128
+   },
+   "set": {
+    "g_ready": 0,
+    "g_lanes": 1,
+    "g_saucer_x": 74,
+    "g_shot_x": 78,
+    "g_shot_y": 3,
+    "g_burst": 0
+   }
+  }
+ ],
+ "53": [
+  {
+   "say": "Let the random number be right for a bomb, in wave 3.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 5,
+   "set": {
+    "g_ready": 0,
+    "g_random": 64,
+    "g_wave": 3
+   }
+  },
+  {
+   "say": "Go to wave 9.",
+   "before": "button",
+   "from": "StartGame then KernelDraw",
+   "frames": 5,
+   "set": {
+    "g_ready": 0,
+    "g_swarm_count": 0,
+    "g_wave": 8
+   }
+  },
+  {
+   "say": "Press the button on the title screen. The game begins.",
+   "before": "button",
+   "from": "StartGame",
+   "frames": 6
+  }
+ ],
+ "56": [
+  {
+   "say": "Hold the joystick to the left and up.",
+   "from": "KeeperUpdate",
+   "hold": "up and left"
+  },
+  {
+   "say": "Hold the joystick to the right and down.",
+   "from": "KeeperUpdate",
+   "hold": "down and right"
+  },
+  {
+   "say": "Hold the reset switch.",
+   "from": "FrameBeginOverscan",
+   "hold": "reset"
+  }
+ ],
+ "57": [
+  {
+   "say": "Hold the joystick to the left and up.",
+   "from": "KeeperUpdate",
+   "hold": "up and left"
+  },
+  {
+   "say": "Hold the joystick to the right and down.",
+   "from": "KeeperUpdate",
+   "hold": "down and right"
+  },
+  {
+   "say": "Stand below a rock, and walk up.",
+   "from": "KeeperUpdate",
+   "hold": "up",
+   "set": {
+    "g_keeper_x": 28,
+    "g_keeper_y": 40
+   }
+  },
+  {
+   "say": "Put the keeper to the left of a rock, and walk to the right.",
+   "from": "KeeperUpdate",
+   "hold": "right",
+   "set": {
+    "g_keeper_x": 16,
+    "g_keeper_y": 24
+   }
+  },
+  {
+   "say": "Put the keeper onto the Pier, at its closed right side, and walk to the right.",
+   "from": "KeeperUpdate",
+   "hold": "right",
+   "set": {
+    "g_room": 1,
+    "g_room_first": 12,
+    "g_keeper_x": 144,
+    "g_keeper_y": 40
+   }
+  },
+  {
+   "say": "Put the keeper into the Boathouse, at its closed left side, and walk to the left.",
+   "from": "KeeperUpdate",
+   "hold": "left",
+   "set": {
+    "g_room": 2,
+    "g_room_first": 24,
+    "g_keeper_x": 8,
+    "g_keeper_y": 40
+   }
+  }
+ ],
+ "58": [
+  {
+   "say": "Stand at the left edge, and walk to the left.",
+   "from": "KeeperUpdate",
+   "hold": "left",
+   "set": {
+    "g_keeper_x": 0,
+    "g_keeper_y": 44
+   }
+  },
+  {
+   "say": "Stand at the right edge, and walk to the right.",
+   "from": "KeeperUpdate",
+   "hold": "right",
+   "set": {
+    "g_keeper_x": 152,
+    "g_keeper_y": 44
+   }
+  },
+  {
+   "say": "Stand at the top edge, and walk up.",
+   "from": "KeeperUpdate",
+   "hold": "up",
+   "set": {
+    "g_keeper_y": 1
+   }
+  },
+  {
+   "say": "Go to the Pier, stand at the bottom edge, and walk down.",
+   "from": "KeeperUpdate",
+   "hold": "down",
+   "set": {
+    "g_room": 1,
+    "g_room_first": 12,
+    "g_keeper_y": 88
+   }
+  },
+  {
+   "say": "Walk to the left and up, inside the room.",
+   "from": "KeeperUpdate",
+   "hold": "up and left"
+  },
+  {
+   "say": "Walk to the right and down, inside the room.",
+   "from": "KeeperUpdate",
+   "hold": "down and right"
+  }
+ ],
+ "59": [
+  {
+   "say": "Stand on the crank in the Boathouse, and press the button.",
+   "from": "ItemUpdate",
+   "hold": "button",
+   "set": {
+    "g_room": 2,
+    "g_room_first": 24,
+    "g_keeper_x": 76,
+    "g_keeper_y": 44
+   }
+  },
+  {
+   "say": "Carry the crank, and press the button.",
+   "from": "ItemUpdate",
+   "hold": "button",
+   "set": {
+    "g_item_held": 0
+   }
+  },
+  {
+   "say": "Let the crank lie on the floor of the room.",
+   "from": "ItemUpdate",
+   "set": {
+    "g_item_rooms": 0,
+    "g_ys": 88
+   }
+  }
+ ],
+ "60": [
+  {
+   "say": "Carry the crank to the right.",
+   "from": "ItemUpdate",
+   "set": {
+    "g_item_held": 0
+   }
+  },
+  {
+   "say": "Carry the crank to the left.",
+   "from": "ItemUpdate",
+   "set": {
+    "g_item_held": 0,
+    "g_keeper_faces_left": 1
+   }
+  },
+  {
+   "say": "Carry the crank at the right edge, near the floor.",
+   "from": "ItemUpdate",
+   "set": {
+    "g_item_held": 0,
+    "g_keeper_x": 152,
+    "g_keeper_y": 88
+   }
+  }
+ ],
+ "61": [
+  {
+   "say": "Stand on the crank in the Boathouse, and press the button.",
+   "from": "ItemUpdate",
+   "hold": "button",
+   "set": {
+    "g_room": 2,
+    "g_room_first": 24,
+    "g_keeper_x": 76,
+    "g_keeper_y": 44
+   }
+  },
+  {
+   "say": "Carry the crank, and press the button.",
+   "from": "ItemUpdate",
+   "hold": "button",
+   "set": {
+    "g_item_held": 0
+   }
+  }
+ ],
+ "62": [
+  {
+   "say": "Stand at the tower door with the key.",
+   "from": "GateUpdate",
+   "set": {
+    "g_item_held": 3,
+    "g_keeper_x": 76,
+    "g_keeper_y": 8
+   }
+  },
+  {
+   "say": "Stand in the lair. There is no eel yet, so it opens at once.",
+   "from": "GateUpdate",
+   "set": {
+    "g_room": 6,
+    "g_room_first": 72
+   }
+  }
+ ],
+ "63": [
+  {
+   "say": "Stand on the Pier, far away from the crab.",
+   "from": "KeeperUpdate",
+   "frames": 4,
+   "set": {
+    "g_room": 1,
+    "g_room_first": 12,
+    "g_keeper_x": 20,
+    "g_keeper_y": 40
+   }
+  },
+  {
+   "say": "Let the crab come to its right end.",
+   "from": "KeeperUpdate",
+   "frames": 4,
+   "set": {
+    "g_room": 1,
+    "g_room_first": 12,
+    "g_x": 104,
+    "g_keeper_x": 20,
+    "g_keeper_y": 40
+   }
+  },
+  {
+   "say": "Stand in the way of the crab.",
+   "from": "KeeperUpdate",
+   "set": {
+    "g_room": 1,
+    "g_room_first": 12,
+    "g_x": 60,
+    "g_keeper_x": 62,
+    "g_keeper_y": 56
+   }
+  }
+ ],
+ "64": [
+  {
+   "say": "Stand in the Grotto, near the eel on its left side.",
+   "from": "FrameWaitEnd",
+   "frames": 5,
+   "set": {
+    "g_room": 6,
+    "g_room_first": 72,
+    "g_keeper_x": 40,
+    "g_keeper_y": 50
+   }
+  },
+  {
+   "say": "Stand to the right of the eel and below it.",
+   "from": "FrameWaitEnd",
+   "frames": 4,
+   "set": {
+    "g_room": 6,
+    "g_room_first": 72,
+    "g_keeper_x": 140,
+    "g_keeper_y": 80
+   }
+  },
+  {
+   "say": "Let the eel catch the keeper.",
+   "from": "FrameWaitEnd",
+   "set": {
+    "g_room": 6,
+    "g_room_first": 72,
+    "g_keeper_x": 70,
+    "g_keeper_y": 62
+   }
+  },
+  {
+   "say": "The eel is dead.",
+   "from": "FrameWaitEnd",
+   "set": {
+    "g_room": 6,
+    "g_room_first": 72,
+    "g_eel_health": 0
+   }
+  }
+ ],
+ "65": [
+  {
+   "say": "Stand in the Grotto with the foghorn, to the left of the eel, and press the button.",
+   "from": "FrameWaitEnd",
+   "hold": "button",
+   "frames": 30,
+   "set": {
+    "g_room": 6,
+    "g_room_first": 72,
+    "g_item_held": 1,
+    "g_keeper_x": 30,
+    "g_keeper_y": 62
+   }
+  },
+  {
+   "say": "The same, but the eel can take only one more hit.",
+   "from": "FrameWaitEnd",
+   "hold": "button",
+   "frames": 24,
+   "set": {
+    "g_room": 6,
+    "g_room_first": 72,
+    "g_item_held": 1,
+    "g_eel_health": 1,
+    "g_keeper_x": 30,
+    "g_keeper_y": 62
+   }
+  },
+  {
+   "say": "Stand in the Grotto without the foghorn, and wait for the spit.",
+   "from": "FrameWaitEnd",
+   "frames": 40,
+   "set": {
+    "g_room": 6,
+    "g_room_first": 72,
+    "g_keeper_x": 20,
+    "g_keeper_y": 62
+   }
+  },
+  {
+   "say": "Look to the left and blow the foghorn, away from the eel.",
+   "from": "FrameWaitEnd",
+   "hold": "button",
+   "frames": 24,
+   "set": {
+    "g_room": 6,
+    "g_room_first": 72,
+    "g_item_held": 1,
+    "g_keeper_x": 30,
+    "g_keeper_y": 40,
+    "g_keeper_faces_left": 1
+   }
+  },
+  {
+   "say": "Put a spit in front of the keeper.",
+   "from": "ShotUpdate",
+   "set": {
+    "g_room": 6,
+    "g_room_first": 72,
+    "g_keeper_x": 20,
+    "g_keeper_y": 40,
+    "g_shot_xs+1": 24,
+    "g_shot_ys+1": 43,
+    "g_lefts+1": 1
+   }
+  },
+  {
+   "say": "Put a spit into a wall.",
+   "from": "FrameWaitEnd",
+   "frames": 3,
+   "set": {
+    "g_shot_xs+1": 4,
+    "g_shot_ys+1": 8,
+    "g_lefts+1": 0,
+    "g_room": 6,
+    "g_room_first": 72,
+    "g_keeper_x": 20,
+    "g_keeper_y": 40
+   }
+  }
+ ],
+ "66": [
+  {
+   "say": "Stand in the Tower with the lens, below the lamp.",
+   "from": "KeeperUpdate",
+   "frames": 24,
+   "set": {
+    "g_room": 3,
+    "g_room_first": 36,
+    "g_item_held": 2,
+    "g_keeper_x": 76,
+    "g_keeper_y": 40
+   }
+  },
+  {
+   "say": "Let the song be at its last note.",
+   "from": "KeeperUpdate",
+   "frames": 68,
+   "set": {
+    "g_note": 14,
+    "g_note_left": 0,
+    "g_lamp_lit": 1
+   }
+  }
+ ],
+ "68": [
+  {
+   "say": "Stand on the first star.",
+   "from": "KeeperUpdate",
+   "set": {
+    "g_keeper_x": 20,
+    "g_keeper_y": 12
+   }
+  },
+  {
+   "say": "Stand on the last star with eight points.",
+   "from": "KeeperUpdate",
+   "frames": 4,
+   "set": {
+    "g_item_held": 8,
+    "g_keeper_x": 140,
+    "g_keeper_y": 48
+   }
+  }
+ ]
+}

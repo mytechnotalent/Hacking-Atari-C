@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">Too few sprites</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 60: Sharing One Sprite: The Art of Flicker</text>
+<rect x="40" y="130" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="170" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="170" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">The TIA has two sprites. The keeper needs one. The</text>
+<text x="105" y="211.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">other one must show everything else: items on the</text>
+<text x="105" y="253.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">floor, the item in the hand, the crab, the eel.</text>
+<rect x="40" y="291" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="331" font-family="'Courier New',monospace" font-size="32" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="331" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">What if two items lie in the same room? The program</text>
+<text x="105" y="372.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">of last week showed only the first one. The other was</text>
+<text x="105" y="414.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">invisible, but you could pick it up. Not nice.</text>
+<rect x="40" y="452" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="492" font-family="'Courier New',monospace" font-size="32" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="492" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">The solution of all Atari programmers: take turns.</text>
+<text x="105" y="533.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Your two guards did it in chapter 41, and the bombs</text>
+<text x="105" y="575.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">in chapter 50. Now it is for any number of things.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 60</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">03</text>
+</svg>

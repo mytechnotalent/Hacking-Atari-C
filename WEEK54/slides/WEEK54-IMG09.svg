@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">A race with the beam</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 54: Drawing a Room: The Playfield in Pure C</text>
+<rect x="40" y="130" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="170" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="170" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">We win, but look how close it is: two cycles at the</text>
+<text x="105" y="211.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">end! That is less than one step of the chip.</text>
+<rect x="40" y="249" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="289" font-family="'Courier New',monospace" font-size="32" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="289" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">And now think of the rest. There is no sprite yet, no</text>
+<text x="105" y="330.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">item, and no shot. They must change in the same line,</text>
+<text x="105" y="372.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">too. For all of this C is too slow.</text>
+<rect x="40" y="410" width="1120" height="159" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="448" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Register  Our C is ready at cycle  The beam comes at cycle</text>
+<text x="60" y="481.8" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">pf0       14                       22</text>
+<text x="60" y="515.6" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">pf1       25                       28</text>
+<text x="60" y="549.4" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">pf2       36                       38</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 54</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">09</text>
+</svg>

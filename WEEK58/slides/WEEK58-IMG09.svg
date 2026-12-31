@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">A fair map</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 58: Eight Rooms: A World on Four Kilobytes</text>
+<rect x="40" y="130" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="170" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="170" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Lampkeeper keeps them all. You see the tower door in</text>
+<text x="105" y="211.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">the first minute, and you get the key at the very</text>
+<text x="105" y="253.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">end.</text>
+<rect x="40" y="291" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="331" font-family="'Courier New',monospace" font-size="32" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="331" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">The player should never come into a room and be hit</text>
+<text x="105" y="372.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">at once.</text>
+<rect x="40" y="410" width="1120" height="66" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="450" font-family="'Courier New',monospace" font-size="32" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="450" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">A dead end needs a reward.</text>
+<rect x="40" y="488" width="1120" height="66" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="528" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">4</text>
+<text x="105" y="528" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Each room should have one thing that you remember.</text>
+<rect x="40" y="566" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="606" font-family="'Courier New',monospace" font-size="32" fill="#00d4ff" xml:space="preserve">5</text>
+<text x="105" y="606" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">The player should see a locked door before finding</text>
+<text x="105" y="647.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">the key.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 58</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">09</text>
+</svg>

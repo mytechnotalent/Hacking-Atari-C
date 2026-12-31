@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">The egg timer</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 15: The Heartbeat of the TV: One Frame with 262 Lines</text>
+<rect x="40" y="130" width="1120" height="100" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="167.5" font-family="'Courier New',monospace" font-size="30" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="167.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">A game does not always think for the same time. But the</text>
+<text x="105" y="206.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">picture must start at exactly the right line. How?</text>
+<rect x="40" y="242" width="1120" height="100" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="279.5" font-family="'Courier New',monospace" font-size="30" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="279.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">Do what you do with an egg. You set a kitchen timer, do</text>
+<text x="105" y="318.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">something else, and then you wait until it rings.</text>
+<rect x="40" y="354" width="1120" height="140" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="391.5" font-family="'Courier New',monospace" font-size="30" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="391.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">Between the brackets of the loop there is nothing. The</text>
+<text x="105" y="430.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">program only asks again and again: is the time up? When</text>
+<text x="105" y="469.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">the timer goes below 0, bit 7 of RIOT.timint becomes 1.</text>
+<rect x="40" y="506" width="1120" height="159" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="544" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve"><tspan fill="#00d4ff">static</tspan> <tspan fill="#00d4ff">void</tspan> WaitTimer(<tspan fill="#00d4ff">void</tspan>) {</text>
+<text x="60" y="577.8" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">    <tspan fill="#00d4ff">while</tspan> (!(RIOT.timint &amp; TIMER_DONE)) {</text>
+<text x="60" y="611.6" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">    }</text>
+<text x="60" y="645.4" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">}</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 15</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">05</text>
+</svg>

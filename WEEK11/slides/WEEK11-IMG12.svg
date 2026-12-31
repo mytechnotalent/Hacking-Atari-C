@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">Key Takeaways</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 11</text>
+<rect x="40" y="130" width="1120" height="66" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="170" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="170" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">A table is a row of boxes with one name.</text>
+<rect x="40" y="208" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="248" font-family="'Courier New',monospace" font-size="32" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="248" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">The first place has the number 0. A table with 5</text>
+<text x="105" y="289.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">numbers ends at 4.</text>
+<rect x="40" y="327" width="1120" height="66" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="367" font-family="'Courier New',monospace" font-size="32" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="367" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">const puts a table into the ROM.</text>
+<rect x="40" y="405" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="445" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">4</text>
+<text x="105" y="445" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">The index can be a variable, and a loop can walk</text>
+<text x="105" y="486.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">through the table.</text>
+<rect x="40" y="524" width="1120" height="66" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="564" font-family="'Courier New',monospace" font-size="32" fill="#00d4ff" xml:space="preserve">5</text>
+<text x="105" y="564" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">C never checks if the index is too big.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 11</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">12</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">How it works</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 51: Sky Swarm 8: Lives and the End</text>
+<rect x="40" y="130" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="170" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="170" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">This short time without a ship is important. It says:</text>
+<text x="105" y="211.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">something was lost.</text>
+<rect x="40" y="249" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="289" font-family="'Courier New',monospace" font-size="32" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="289" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">First the bombs. ShipBreak calls BombClear at once.</text>
+<text x="105" y="330.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Imagine a second bomb was just above you. It would</text>
+<text x="105" y="372.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">hit the new ship in its first moment.</text>
+<rect x="40" y="410" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="450" font-family="'Courier New',monospace" font-size="32" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="450" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Who is asked first? In Play, the broken ship comes</text>
+<text x="105" y="491.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">first, then the number of enemies.</text>
+<rect x="40" y="529" width="1120" height="125" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="567" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Frames    What you see</text>
+<text x="60" y="600.8" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">90 to 30  Two pictures of broken pieces, in turns, every 8 frames</text>
+<text x="60" y="634.6" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">30 to 0   Nothing. The ship is gone</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 51</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">05</text>
+</svg>

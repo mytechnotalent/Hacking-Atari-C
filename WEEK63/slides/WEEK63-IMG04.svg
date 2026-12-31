@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">Did it pinch you?</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 63: The Crab: Your First Enemy</text>
+<rect x="40" y="130" width="1120" height="53" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="162.5" font-family="'Courier New',monospace" font-size="26" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="162.5" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">It is the touch check again, but with two differences.</text>
+<rect x="40" y="195" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="227.5" font-family="'Courier New',monospace" font-size="26" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="227.5" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">First, the crab is drawn with double width, so it is 16 pixels</text>
+<text x="105" y="261.3" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">wide and 8 high. The keeper is 8 wide.</text>
+<rect x="40" y="294" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="326.5" font-family="'Courier New',monospace" font-size="26" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="326.5" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Second, the area is smaller than the picture. The crab and the</text>
+<text x="105" y="360.3" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">keeper would already touch at a distance of 7 pixels, but the crab</text>
+<text x="105" y="394.1" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">pinches only at 5.</text>
+<rect x="40" y="427" width="1120" height="318" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="464.128" font-family="'Courier New',monospace" font-size="25.1282" fill="#c0c0c0" xml:space="preserve"><tspan fill="#00d4ff">static</tspan> <tspan fill="#00d4ff">unsigned</tspan> <tspan fill="#00d4ff">char</tspan> IsKeeperPinched(<tspan fill="#00d4ff">void</tspan>) {</text>
+<text x="60" y="496.795" font-family="'Courier New',monospace" font-size="25.1282" fill="#c0c0c0" xml:space="preserve">    <tspan fill="#00d4ff">unsigned</tspan> <tspan fill="#00d4ff">char</tspan> gap = g_keeper_x + PINCH_LEFT;</text>
+<text x="60" y="529.462" font-family="'Courier New',monospace" font-size="25.1282" fill="#c0c0c0" xml:space="preserve">    gap -= g_x;</text>
+<text x="60" y="562.128" font-family="'Courier New',monospace" font-size="25.1282" fill="#c0c0c0" xml:space="preserve">    <tspan fill="#00d4ff">if</tspan> (gap &gt; PINCH_WIDTH)</text>
+<text x="60" y="594.795" font-family="'Courier New',monospace" font-size="25.1282" fill="#c0c0c0" xml:space="preserve">        <tspan fill="#00d4ff">return</tspan> 0;</text>
+<text x="60" y="627.462" font-family="'Courier New',monospace" font-size="25.1282" fill="#c0c0c0" xml:space="preserve">    gap = g_keeper_y + PINCH_ROWS;</text>
+<text x="60" y="660.128" font-family="'Courier New',monospace" font-size="25.1282" fill="#c0c0c0" xml:space="preserve">    gap -= CRAB_Y;</text>
+<text x="60" y="692.795" font-family="'Courier New',monospace" font-size="25.1282" fill="#c0c0c0" xml:space="preserve">    <tspan fill="#00d4ff">return</tspan> gap &lt;= PINCH_ROWS + PINCH_ROWS;</text>
+<text x="60" y="725.462" font-family="'Courier New',monospace" font-size="25.1282" fill="#c0c0c0" xml:space="preserve">}</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 63</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">04</text>
+</svg>

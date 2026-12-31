@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">What happens then</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 63: The Crab: Your First Enemy</text>
+<rect x="40" y="130" width="1120" height="130" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="165" font-family="'Courier New',monospace" font-size="28" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="165" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">The keeper goes back to the Rocks, and there is a sound. You</text>
+<text x="105" y="201.4" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">keep the item in your hand. Losing two seconds is enough of a</text>
+<text x="105" y="237.8" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">punishment.</text>
+<rect x="40" y="272" width="1120" height="130" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="307" font-family="'Courier New',monospace" font-size="28" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="307" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">KeeperInit was written in chapter 55 for the start of the</text>
+<text x="105" y="343.4" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">game, and now it does this job as well. Small functions that</text>
+<text x="105" y="379.8" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">do one thing can be used again.</text>
+<rect x="40" y="414" width="1120" height="331" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="449.615" font-family="'Courier New',monospace" font-size="23.6154" fill="#c0c0c0" xml:space="preserve"><tspan fill="#00d4ff">void</tspan> CrabUpdate(<tspan fill="#00d4ff">void</tspan>) {</text>
+<text x="60" y="480.315" font-family="'Courier New',monospace" font-size="23.6154" fill="#c0c0c0" xml:space="preserve">    <tspan fill="#00d4ff">if</tspan> (g_room != ROOM_PIER)</text>
+<text x="60" y="511.015" font-family="'Courier New',monospace" font-size="23.6154" fill="#c0c0c0" xml:space="preserve">        <tspan fill="#00d4ff">return</tspan>;</text>
+<text x="60" y="541.715" font-family="'Courier New',monospace" font-size="23.6154" fill="#c0c0c0" xml:space="preserve">    Walk();</text>
+<text x="60" y="572.415" font-family="'Courier New',monospace" font-size="23.6154" fill="#c0c0c0" xml:space="preserve">    <tspan fill="#00d4ff">if</tspan> (IsKeeperPinched()) {</text>
+<text x="60" y="603.115" font-family="'Courier New',monospace" font-size="23.6154" fill="#c0c0c0" xml:space="preserve">        RoomEnter(ROOM_ROCKS);</text>
+<text x="60" y="633.815" font-family="'Courier New',monospace" font-size="23.6154" fill="#c0c0c0" xml:space="preserve">        KeeperInit();</text>
+<text x="60" y="664.515" font-family="'Courier New',monospace" font-size="23.6154" fill="#c0c0c0" xml:space="preserve">        SoundPlay(SOUND_KEEPER_HIT);</text>
+<text x="60" y="695.215" font-family="'Courier New',monospace" font-size="23.6154" fill="#c0c0c0" xml:space="preserve">    }</text>
+<text x="60" y="725.915" font-family="'Courier New',monospace" font-size="23.6154" fill="#c0c0c0" xml:space="preserve">}</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 63</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">05</text>
+</svg>

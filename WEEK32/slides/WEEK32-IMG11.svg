@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">Watch It in Stella</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">One step: g_catcher_x = START_X;</text>
+<rect x="40" y="130" width="1120" height="94" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="165" font-family="'Courier New',monospace" font-size="28" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="165" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">Puts START_X into g_catcher_x. g_catcher_x: Column of the</text>
+<text x="105" y="201.4" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">catcher. START_X is 76: Column of the start.</text>
+<rect x="40" y="236" width="1120" height="57" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="271" font-family="'Courier New',monospace" font-size="28" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="271" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">g_catcher_x at $92 was 0 and is now 76.</text>
+<rect x="40" y="305" width="1120" height="94" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="340" font-family="'Courier New',monospace" font-size="28" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="340" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">The beam is in line 232 after the vertical sync, in the dark</text>
+<text x="105" y="376.4" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">part at the left.</text>
+<rect x="40" y="411" width="1120" height="244" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="439.953" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve"><tspan fill="#00ff41" font-weight="bold">PS&gt;</tspan> .\book\build_chapter.ps1 32 -Step</text>
+<text x="60" y="461.992" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve"></text>
+<text x="60" y="484.03" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve"><tspan fill="#00ff41" font-weight="bold">&gt;</tspan> stepWhile pc!=f1bd      frame 62  line 232  cycle 6</text>
+<text x="60" y="506.069" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">F1B8  lda #$4c</text>
+<text x="60" y="528.108" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">F1BA  sta g_catcher_x</text>
+<text x="60" y="550.147" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">A=4C  X=01  Y=05  SP=FB  PC=F1BD</text>
+<text x="60" y="572.185" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">$80  50 F0 90 F0 98 F0 78 F0   A0 F0 50 F0 FF 66 00 00   00 90*4C 00 00 00 00 00   00 00 F0 00 00 00 00 00</text>
+<text x="60" y="594.224" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">$A0  00 00 8B 00 B4 00 00 00   00 00 00 00 00 00 00 00   00 00 00 00 00 00 00 00   00 00 00 00 00 00 00 00</text>
+<text x="60" y="616.263" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">$C0  00 00 00 00 00 00 00 00   00 00 00 00 00 00 2A 00   00 00 3D 00 00 00 00 00   03 00 00 00 00 D6 00 16</text>
+<text x="60" y="638.302" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">$E0  18 FF 10 00 0C 00 00 00   00 00 00 00 00 0A 18 05   97 F6 F7 F6 42 F7 75 F2   D5 F5 87 F3 03 F4 B4 F1</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 32</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">11</text>
+</svg>

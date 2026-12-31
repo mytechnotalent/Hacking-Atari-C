@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">Key Takeaways</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 24</text>
+<rect x="40" y="130" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="170" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="170" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Random numbers of a computer are a long chain that</text>
+<text x="105" y="211.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">looks like chance.</text>
+<rect x="40" y="249" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="289" font-family="'Courier New',monospace" font-size="32" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="289" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">The chain begins with a seed. Take the time until a</text>
+<text x="105" y="330.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">button is pressed.</text>
+<rect x="40" y="368" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="408" font-family="'Courier New',monospace" font-size="32" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="408" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">A mask gives you 0 to 7. What you do not want, you</text>
+<text x="105" y="449.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">throw away.</text>
+<rect x="40" y="487" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="527" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">4</text>
+<text x="105" y="527" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">The button is bit 7 of TIA.inpt4, and 0 means</text>
+<text x="105" y="568.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">pressed.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 24</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">14</text>
+</svg>

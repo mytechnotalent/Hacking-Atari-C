@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">How it works</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 29: Star Catch 2: The Sky, the Ground and the Catcher</text>
+<rect x="40" y="130" width="1120" height="190" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="170" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="170" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Counting cycles. Numbers like ; 14, must be before 24</text>
+<text x="105" y="211.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">are the most important comments in this file. They</text>
+<text x="105" y="253.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">say: at this place, 14 cycles of the line have</text>
+<text x="105" y="294.8" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">passed.</text>
+<rect x="40" y="332" width="1120" height="190" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="372" font-family="'Courier New',monospace" font-size="32" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="372" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Pictures with poses. In g_art the catcher has two</text>
+<text x="105" y="413.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">pictures, one behind the other: the feet together,</text>
+<text x="105" y="455.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">and the feet apart. The first has the number 8, the</text>
+<text x="105" y="496.8" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">next one 16.</text>
+<rect x="40" y="534" width="1120" height="154" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="570.958" font-family="'Courier New',monospace" font-size="24.9584" fill="#c0c0c0" xml:space="preserve">Part of the frame             What happens</text>
+<text x="60" y="603.404" font-family="'Courier New',monospace" font-size="24.9584" fill="#c0c0c0" xml:space="preserve">The dark lines at the top     Prepare: sound, and the text <tspan fill="#00d4ff">for</tspan> the score</text>
+<text x="60" y="635.85" font-family="'Courier New',monospace" font-size="24.9584" fill="#c0c0c0" xml:space="preserve">The picture                   KernelDraw: nothing <tspan fill="#00d4ff">else</tspan> has time</text>
+<text x="60" y="668.296" font-family="'Courier New',monospace" font-size="24.9584" fill="#c0c0c0" xml:space="preserve">The dark lines at the bottom  UpdateGame: the rules of the game</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 29</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">06</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">Whose turn is it?</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 60: Sharing One Sprite: The Art of Flicker</text>
+<rect x="40" y="130" width="1120" height="130" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="165" font-family="'Courier New',monospace" font-size="28" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="165" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">g_shown is the number of the item that was on the screen</text>
+<text x="105" y="201.4" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">last. It is a static variable of the file, so it keeps its</text>
+<text x="105" y="237.8" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">number until the next frame.</text>
+<rect x="40" y="272" width="1120" height="130" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="307" font-family="'Courier New',monospace" font-size="28" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="307" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">if (++g_shown &gt;= ITEM_COUNT) g_shown = 0; goes in a circle:</text>
+<text x="105" y="343.4" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">0, 1, 2, 3, 0, 1... First 1 is added, then the question is</text>
+<text x="105" y="379.8" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">asked.</text>
+<rect x="40" y="414" width="1120" height="331" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="436.734" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve"><tspan fill="#00d4ff">static</tspan> <tspan fill="#00d4ff">unsigned</tspan> <tspan fill="#00d4ff">char</tspan> ShowNextItem(<tspan fill="#00d4ff">void</tspan>) {</text>
+<text x="60" y="450.689" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">    <tspan fill="#00d4ff">unsigned</tspan> <tspan fill="#00d4ff">char</tspan> tries;</text>
+<text x="60" y="464.643" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">    <tspan fill="#00d4ff">for</tspan> (tries = ITEM_COUNT; tries; --tries) {</text>
+<text x="60" y="478.598" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">        <tspan fill="#00d4ff">if</tspan> (++g_shown &gt;= ITEM_COUNT)</text>
+<text x="60" y="492.552" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">            g_shown = 0;</text>
+<text x="60" y="506.507" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">        <tspan fill="#00d4ff">if</tspan> (g_item_rooms[g_shown] != g_room)</text>
+<text x="60" y="520.462" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">            <tspan fill="#00d4ff">continue</tspan>;</text>
+<text x="60" y="534.416" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">        g_item_shown_x = g_xs[g_shown];</text>
+<text x="60" y="548.371" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">        g_item_shown_y = g_ys[g_shown];</text>
+<text x="60" y="562.325" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve"><tspan fill="#666">        /* The floor has the sprite for the carried item. */</tspan></text>
+<text x="60" y="576.28" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">        <tspan fill="#00d4ff">if</tspan> (g_item_shown_y &gt; LAST_Y)</text>
+<text x="60" y="590.234" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">            g_item_shown_y = LAST_Y;</text>
+<text x="60" y="604.189" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">        g_item_shown_art = g_shown &lt;&lt; 3;</text>
+<text x="60" y="618.143" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">        TIA.colup1 = g_colors[g_shown];</text>
+<text x="60" y="632.098" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">        TIA.refp1 = 0;</text>
+<text x="60" y="646.052" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">        TIA.nusiz1 = SIZE_ITEM;</text>
+<text x="60" y="660.007" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">        <tspan fill="#00d4ff">if</tspan> (g_shown == g_item_held)</text>
+<text x="60" y="673.962" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">            HoldOut();</text>
+<text x="60" y="687.916" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">        <tspan fill="#00d4ff">return</tspan> 1;</text>
+<text x="60" y="701.871" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">    }</text>
+<text x="60" y="715.825" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">    <tspan fill="#00d4ff">return</tspan> 0;</text>
+<text x="60" y="729.78" font-family="'Courier New',monospace" font-size="10.7343" fill="#c0c0c0" xml:space="preserve">}</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 60</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">04</text>
+</svg>

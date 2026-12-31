@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">The plan</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 35: Vault Chase 1: The Maze</text>
+<rect x="40" y="130" width="1120" height="47" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="147.5" font-family="'Courier New',monospace" font-size="14" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="147.5" font-family="'Courier New',monospace" font-size="14" fill="#c0c0c0" xml:space="preserve">You take a lot with you from Star Catch: the title, the score, the sounds, the main loop. Good programmers do not start</text>
+<text x="105" y="165.7" font-family="'Courier New',monospace" font-size="14" fill="#c0c0c0" xml:space="preserve">from zero.</text>
+<rect x="40" y="189" width="1120" height="29" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="206.5" font-family="'Courier New',monospace" font-size="14" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="206.5" font-family="'Courier New',monospace" font-size="14" fill="#c0c0c0" xml:space="preserve">Run through the maze. You cannot go through walls.</text>
+<rect x="40" y="230" width="1120" height="29" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="247.5" font-family="'Courier New',monospace" font-size="14" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="247.5" font-family="'Courier New',monospace" font-size="14" fill="#c0c0c0" xml:space="preserve">There is always one coin. Take it, and the next one appears somewhere else.</text>
+<rect x="40" y="271" width="1120" height="29" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="288.5" font-family="'Courier New',monospace" font-size="14" fill="#00ff41" xml:space="preserve">4</text>
+<text x="105" y="288.5" font-family="'Courier New',monospace" font-size="14" fill="#c0c0c0" xml:space="preserve">The ninth and last coin of a level is a diamond.</text>
+<rect x="40" y="312" width="1120" height="29" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="329.5" font-family="'Courier New',monospace" font-size="14" fill="#00d4ff" xml:space="preserve">5</text>
+<text x="105" y="329.5" font-family="'Courier New',monospace" font-size="14" fill="#c0c0c0" xml:space="preserve">A guard catches you: one life is gone.</text>
+<rect x="40" y="353" width="1120" height="29" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="370.5" font-family="'Courier New',monospace" font-size="14" fill="#ffaa00" xml:space="preserve">6</text>
+<text x="105" y="370.5" font-family="'Courier New',monospace" font-size="14" fill="#c0c0c0" xml:space="preserve">Two coins of each level are magic. Take one, and the guards are afraid. Now you catch them.</text>
+<rect x="40" y="394" width="1120" height="351" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="431.154" font-family="'Courier New',monospace" font-size="25.1538" fill="#c0c0c0" xml:space="preserve">Week  What comes in</text>
+<text x="60" y="463.854" font-family="'Courier New',monospace" font-size="25.1538" fill="#c0c0c0" xml:space="preserve">35    The maze</text>
+<text x="60" y="496.554" font-family="'Courier New',monospace" font-size="25.1538" fill="#c0c0c0" xml:space="preserve">36    The runner</text>
+<text x="60" y="529.254" font-family="'Courier New',monospace" font-size="25.1538" fill="#c0c0c0" xml:space="preserve">37    Walls that stop you</text>
+<text x="60" y="561.954" font-family="'Courier New',monospace" font-size="25.1538" fill="#c0c0c0" xml:space="preserve">38    Coins</text>
+<text x="60" y="594.654" font-family="'Courier New',monospace" font-size="25.1538" fill="#c0c0c0" xml:space="preserve">39    A guard who strolls around</text>
+<text x="60" y="627.354" font-family="'Courier New',monospace" font-size="25.1538" fill="#c0c0c0" xml:space="preserve">40    A guard who hunts you</text>
+<text x="60" y="660.054" font-family="'Courier New',monospace" font-size="25.1538" fill="#c0c0c0" xml:space="preserve">41    Two guards, with one sprite</text>
+<text x="60" y="692.754" font-family="'Courier New',monospace" font-size="25.1538" fill="#c0c0c0" xml:space="preserve">42    Magic coins</text>
+<text x="60" y="725.454" font-family="'Courier New',monospace" font-size="25.1538" fill="#c0c0c0" xml:space="preserve">43    Six mazes and levels: the finished game</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 35</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">03</text>
+</svg>

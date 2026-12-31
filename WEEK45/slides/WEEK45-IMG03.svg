@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">The missile, once more</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 45: Sky Swarm 2: The Shot</text>
+<rect x="40" y="130" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="170" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="170" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">In Vault Chase, missile 0 was a coin that lay still.</text>
+<text x="105" y="211.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Now it flies. It has the color of the ship, which is</text>
+<text x="105" y="253.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">just right.</text>
+<rect x="40" y="291" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="331" font-family="'Courier New',monospace" font-size="32" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="331" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">There are only 88 rows. So in row 200, nobody ever</text>
+<text x="105" y="372.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">sees it. No extra variable is needed for is it there</text>
+<text x="105" y="414.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">or not?.</text>
+<rect x="40" y="452" width="1120" height="125" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="490" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">State          How do we know?</text>
+<text x="60" y="523.8" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">It flies       g_shot_y is 0 to 87</text>
+<text x="60" y="557.6" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">There is none  g_shot_y is ROW_HIDDEN, 200</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 45</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">03</text>
+</svg>

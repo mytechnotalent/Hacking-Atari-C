@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">The edge</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 48: Sky Swarm 5: Left, Right, Down</text>
+<rect x="40" y="130" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="170" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="170" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Before each step comes a question: would we go too</text>
+<text x="105" y="211.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">far?</text>
+<rect x="40" y="249" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="289" font-family="'Courier New',monospace" font-size="32" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="289" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">This is about the outer enemy that is still there,</text>
+<text x="105" y="330.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">not about the swarm. If the whole left column is</text>
+<text x="105" y="372.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">gone, the swarm can go further to the left.</text>
+<rect x="40" y="410" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="450" font-family="'Courier New',monospace" font-size="32" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="450" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">At the edge, two things happen: the direction turns</text>
+<text x="105" y="491.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">around, and the gap grows by 3. The swarm comes down.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 48</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">04</text>
+</svg>

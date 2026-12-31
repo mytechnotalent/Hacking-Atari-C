@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">Look before you step</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 57: Walls: Ask Before You Walk</text>
+<rect x="40" y="130" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="170" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="170" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">In chapter 37 the runner asked the maze before each</text>
+<text x="105" y="211.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">step.</text>
+<rect x="40" y="249" width="1120" height="190" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="289" font-family="'Courier New',monospace" font-size="32" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="289" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">The TIA can tell you if two things have touched. But</text>
+<text x="105" y="330.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">then it is too late: the keeper already stands in the</text>
+<text x="105" y="372.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">rock. It is better to ask before the step: is the</text>
+<text x="105" y="413.8" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">place free?</text>
+<rect x="40" y="451" width="1120" height="190" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="491" font-family="'Courier New',monospace" font-size="32" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="491" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">The answer is in the tables with the walls, because</text>
+<text x="105" y="532.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">the picture and the question use the same numbers. So</text>
+<text x="105" y="574.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">the walls that you see are always the walls that you</text>
+<text x="105" y="615.8" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">feel.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 57</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">03</text>
+</svg>

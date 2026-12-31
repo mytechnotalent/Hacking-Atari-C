@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">Watch It in Stella</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">One step: g_score = 70;</text>
+<rect x="40" y="130" width="1120" height="66" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="170" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="170" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Puts 70 into g_score. g_score: Points of the player.</text>
+<rect x="40" y="208" width="1120" height="66" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="248" font-family="'Courier New',monospace" font-size="32" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="248" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">g_score at $9B was 0 and is now 70.</text>
+<rect x="40" y="286" width="1120" height="66" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="326" font-family="'Courier New',monospace" font-size="32" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="326" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">There is no frame yet.</text>
+<rect x="40" y="364" width="1120" height="244" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="392.953" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve"><tspan fill="#00ff41" font-weight="bold">PS&gt;</tspan> .\book\build_chapter.ps1 7 -Step</text>
+<text x="60" y="414.992" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve"></text>
+<text x="60" y="437.03" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve"><tspan fill="#00ff41" font-weight="bold">&gt;</tspan> stepWhile pc!=f024      frame 0  line 37  cycle 27</text>
+<text x="60" y="459.069" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">F01F  lda #$46</text>
+<text x="60" y="481.108" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">F021  sta g_score</text>
+<text x="60" y="503.147" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">A=46  X=00  Y=00  SP=FD  PC=F024</text>
+<text x="60" y="525.185" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">$80  F0 00 00 00 00 00 00 00   7D F0 9A 00 00 00 00 00   00 00 00 00 00 00 00 00   00 00 00*46 00 00 00 00</text>
+<text x="60" y="547.224" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">$A0  00 00 00 00 00 00 00 00   00 00 00 00 00 00 00 00   00 00 00 00 00 00 00 00   00 00 00 00 00 00 00 00</text>
+<text x="60" y="569.263" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">$C0  00 00 00 00 00 00 00 00   00 00 00 00 00 00 00 00   00 00 00 00 00 00 00 00   00 00 00 00 00 00 00 00</text>
+<text x="60" y="591.302" font-family="'Courier New',monospace" font-size="16.9529" fill="#c0c0c0" xml:space="preserve">$E0  00 00 00 00 00 00 00 00   00 00 00 00 00 00 00 00   00 00 00 00 00 00 00 00   00 00 00 00 00 00 16 F0</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 07</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">09</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">Tables for all</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 41: Vault Chase 7: The Second Guard</text>
+<rect x="40" y="130" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="170" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="170" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">One guard had g_guard_x. Two guards have a table:</text>
+<text x="105" y="211.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">g_xs[0] and g_xs[1]. The same with the rows and the</text>
+<text x="105" y="253.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">ways. g_guard says whose turn it is.</text>
+<rect x="40" y="291" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="331" font-family="'Courier New',monospace" font-size="32" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="331" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">So the thinking is written only once. With three</text>
+<text x="105" y="372.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">guards you would have to change two tables, one</text>
+<text x="105" y="414.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">number, and the way the turns are counted.</text>
+<rect x="40" y="452" width="1120" height="159" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="490" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Function       What it does</text>
+<text x="60" y="523.8" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Load           Takes the numbers of this guard out of the tables</text>
+<text x="60" y="557.6" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">TakeAim, Step  Think and walk, as before</text>
+<text x="60" y="591.4" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Save           Puts the numbers back</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 41</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">04</text>
+</svg>

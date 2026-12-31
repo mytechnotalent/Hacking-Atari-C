@@ -1,0 +1,4 @@
+/* FILE: keeper.c */
+/** A robot. */
+const unsigned char g_keeper_art[KEEPER_HEIGHT] =
+    {0x3C, 0x5A, 0x7E, 0x18, 0xFF, 0xBD, 0x24, 0x66};

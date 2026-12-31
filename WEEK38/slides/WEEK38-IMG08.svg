@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">Break it on purpose</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 38: Vault Chase 4: Something to Collect</text>
+<rect x="40" y="130" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="170" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="170" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">In FindCell, remove the first question: g_walk_y &lt;</text>
+<text x="105" y="211.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">MAZE_LINES * CELL &amp;&amp;.</text>
+<rect x="40" y="249" width="1120" height="190" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="289" font-family="'Courier New',monospace" font-size="32" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="289" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Sometimes there is no coin. You run through the whole</text>
+<text x="105" y="330.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">maze, and nothing is there. It lies below the maze,</text>
+<text x="105" y="372.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">in a row that is never drawn, and nobody can ever get</text>
+<text x="105" y="413.8" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">it.</text>
+<rect x="40" y="451" width="1120" height="190" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="491" font-family="'Courier New',monospace" font-size="32" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="491" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">This is a mean mistake, because it happens only</text>
+<text x="105" y="532.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">sometimes. A game with random numbers must be tested</text>
+<text x="105" y="574.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">many times. Our robot has collected many ten thousand</text>
+<text x="105" y="615.8" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">coins.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 38</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">08</text>
+</svg>

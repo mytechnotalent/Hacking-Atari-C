@@ -1,0 +1,17 @@
+# Downloaded by setup.ps1
+/tools/
+
+# Files that the tools make
+build/
+
+# Python
+__pycache__/
+
+# Windows and macOS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+*.swp

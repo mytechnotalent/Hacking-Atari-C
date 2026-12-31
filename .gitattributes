@@ -1,0 +1,12 @@
+*.c linguist-detectable=true
+*.h linguist-language=C
+*.s linguist-detectable=false
+*.py linguist-detectable=false
+*.ps1 linguist-detectable=false
+*.typ linguist-detectable=false
+
+# Line endings: every text file keeps LF, exactly as it was tested.
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.bin binary

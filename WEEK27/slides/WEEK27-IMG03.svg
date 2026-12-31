@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">A melody is a list</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 27: A Song: Notes, Beats and Pauses</text>
+<rect x="40" y="130" width="1120" height="140" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="167.5" font-family="'Courier New',monospace" font-size="30" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="167.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">A note has a pitch and a length. So a song is two tables:</text>
+<text x="105" y="206.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">g_notes has the pitch of each note, and g_beats has its</text>
+<text x="105" y="245.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">length.</text>
+<rect x="40" y="282" width="1120" height="140" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="319.5" font-family="'Courier New',monospace" font-size="30" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="319.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">The length is counted in beats. One beat is 7 frames. A</text>
+<text x="105" y="358.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">note with 2 beats takes 14 frames, about a quarter of a</text>
+<text x="105" y="397.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">second.</text>
+<rect x="40" y="434" width="1120" height="140" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="471.5" font-family="'Courier New',monospace" font-size="30" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="471.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">Such a number is called an end mark. The program does not</text>
+<text x="105" y="510.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">have to know how long the song is. It just reads until it</text>
+<text x="105" y="549.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">finds the mark.</text>
+<rect x="40" y="586" width="1120" height="125" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="624" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Name      Number  Meaning</text>
+<text x="60" y="657.8" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">PAUSE     32      No tone. The pitch ends at 31, so 32 is free</text>
+<text x="60" y="691.6" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">SONG_END  255     Here the song is over</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 27</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">03</text>
+</svg>

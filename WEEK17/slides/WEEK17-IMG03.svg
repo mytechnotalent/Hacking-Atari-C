@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">Twenty blocks</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 17: Walls of Blocks: The Playfield</text>
+<rect x="40" y="130" width="1120" height="140" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="167.5" font-family="'Courier New',monospace" font-size="30" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="167.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">The TIA has a pattern of blocks for each line, the</text>
+<text x="105" y="206.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">playfield. It has 20 bits for the left half of the line.</text>
+<text x="105" y="245.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">Each bit is a block that is 4 pixels wide.</text>
+<rect x="40" y="282" width="1120" height="140" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="319.5" font-family="'Courier New',monospace" font-size="30" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="319.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">The right half has no bits of its own. The TIA draws the</text>
+<text x="105" y="358.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">left half again, either the same or as a mirror image. We</text>
+<text x="105" y="397.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">take the mirror. Bit 0 of TIA.ctrlpf switches it on.</text>
+<rect x="40" y="434" width="1120" height="100" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="471.5" font-family="'Courier New',monospace" font-size="30" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="471.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">Nobody planned this for you. It saved a few wires in the</text>
+<text x="105" y="510.5" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">chip.</text>
+<rect x="40" y="546" width="1120" height="159" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="584" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Register  Bits                    Direction</text>
+<text x="60" y="617.8" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">TIA.pf0   only 4, bit 4 to bit 7  backwards</text>
+<text x="60" y="651.6" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">TIA.pf1   8                       normal: bit 7 is at the left</text>
+<text x="60" y="685.4" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">TIA.pf2   8                       backwards: bit 0 is at the left</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 17</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">03</text>
+</svg>

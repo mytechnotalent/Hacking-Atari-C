@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">The plan</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 54: Drawing a Room: The Playfield in Pure C</text>
+<rect x="40" y="130" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="170" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="170" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">You have made three games, so you know a lot of this.</text>
+<text x="105" y="211.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">In an adventure it all comes together, and most of</text>
+<text x="105" y="253.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">the work is not in the kernel but in the rules.</text>
+<rect x="40" y="291" width="1120" height="454" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="323.673" font-family="'Courier New',monospace" font-size="20.6731" fill="#c0c0c0" xml:space="preserve">Week  What comes in</text>
+<text x="60" y="350.548" font-family="'Courier New',monospace" font-size="20.6731" fill="#c0c0c0" xml:space="preserve">54    A room</text>
+<text x="60" y="377.423" font-family="'Courier New',monospace" font-size="20.6731" fill="#c0c0c0" xml:space="preserve">55    The kernel: the keeper, a thing and two shots</text>
+<text x="60" y="404.298" font-family="'Courier New',monospace" font-size="20.6731" fill="#c0c0c0" xml:space="preserve">56    Walking</text>
+<text x="60" y="431.173" font-family="'Courier New',monospace" font-size="20.6731" fill="#c0c0c0" xml:space="preserve">57    Walls that hold</text>
+<text x="60" y="458.048" font-family="'Courier New',monospace" font-size="20.6731" fill="#c0c0c0" xml:space="preserve">58    Eight rooms</text>
+<text x="60" y="484.923" font-family="'Courier New',monospace" font-size="20.6731" fill="#c0c0c0" xml:space="preserve">59    Four things to carry</text>
+<text x="60" y="511.798" font-family="'Courier New',monospace" font-size="20.6731" fill="#c0c0c0" xml:space="preserve">60    Many things with one sprite</text>
+<text x="60" y="538.673" font-family="'Courier New',monospace" font-size="20.6731" fill="#c0c0c0" xml:space="preserve">61    Sound and a song</text>
+<text x="60" y="565.548" font-family="'Courier New',monospace" font-size="20.6731" fill="#c0c0c0" xml:space="preserve">62    Gates</text>
+<text x="60" y="592.423" font-family="'Courier New',monospace" font-size="20.6731" fill="#c0c0c0" xml:space="preserve">63    The crab</text>
+<text x="60" y="619.298" font-family="'Courier New',monospace" font-size="20.6731" fill="#c0c0c0" xml:space="preserve">64    The eel</text>
+<text x="60" y="646.173" font-family="'Courier New',monospace" font-size="20.6731" fill="#c0c0c0" xml:space="preserve">65    Shots</text>
+<text x="60" y="673.048" font-family="'Courier New',monospace" font-size="20.6731" fill="#c0c0c0" xml:space="preserve">66    The lamp: you can win</text>
+<text x="60" y="699.923" font-family="'Courier New',monospace" font-size="20.6731" fill="#c0c0c0" xml:space="preserve">67    The finished game, seen from above</text>
+<text x="60" y="726.798" font-family="'Courier New',monospace" font-size="20.6731" fill="#c0c0c0" xml:space="preserve">68    Your own game</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 54</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">03</text>
+</svg>

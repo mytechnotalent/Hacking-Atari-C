@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" fill="#00ff41" xml:space="preserve" text-anchor="middle" font-weight="bold">The keeper is not a point</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" fill="#888" xml:space="preserve" text-anchor="middle">Week 57: Walls: Ask Before You Walk</text>
+<rect x="40" y="130" width="1120" height="190" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="170" font-family="'Courier New',monospace" font-size="32" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="170" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Two corners are enough, because no wall is thin</text>
+<text x="105" y="211.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">enough to hide between them. A band is 8 rows high,</text>
+<text x="105" y="253.2" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">and every wall is at least two blocks wide, which</text>
+<text x="105" y="294.8" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">makes 8 pixels.</text>
+<rect x="40" y="332" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="372" font-family="'Courier New',monospace" font-size="32" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="372" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">The question uses &amp;&amp;. If the keeper is at the edge, C</text>
+<text x="105" y="413.6" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">does not even ask for the wall.</text>
+<rect x="40" y="451" width="1120" height="294" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="488.962" font-family="'Courier New',monospace" font-size="25.9615" fill="#c0c0c0" xml:space="preserve"><tspan fill="#00d4ff">static</tspan> <tspan fill="#00d4ff">unsigned</tspan> <tspan fill="#00d4ff">char</tspan> IsColumnFree(<tspan fill="#00d4ff">unsigned</tspan> <tspan fill="#00d4ff">char</tspan> x) {</text>
+<text x="60" y="522.712" font-family="'Courier New',monospace" font-size="25.9615" fill="#c0c0c0" xml:space="preserve">    g_room_probe_x = x;</text>
+<text x="60" y="556.462" font-family="'Courier New',monospace" font-size="25.9615" fill="#c0c0c0" xml:space="preserve">    g_room_probe_y = g_keeper_y;</text>
+<text x="60" y="590.212" font-family="'Courier New',monospace" font-size="25.9615" fill="#c0c0c0" xml:space="preserve">    <tspan fill="#00d4ff">if</tspan> (RoomIsWall())</text>
+<text x="60" y="623.962" font-family="'Courier New',monospace" font-size="25.9615" fill="#c0c0c0" xml:space="preserve">        <tspan fill="#00d4ff">return</tspan> 0;</text>
+<text x="60" y="657.712" font-family="'Courier New',monospace" font-size="25.9615" fill="#c0c0c0" xml:space="preserve">    g_room_probe_y += KEEPER_HEIGHT - 1;</text>
+<text x="60" y="691.462" font-family="'Courier New',monospace" font-size="25.9615" fill="#c0c0c0" xml:space="preserve">    <tspan fill="#00d4ff">return</tspan> !RoomIsWall();</text>
+<text x="60" y="725.212" font-family="'Courier New',monospace" font-size="25.9615" fill="#c0c0c0" xml:space="preserve">}</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">HACKING ATARI C // WEEK 57</text>
+<text x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve" text-anchor="end">05</text>
+</svg>

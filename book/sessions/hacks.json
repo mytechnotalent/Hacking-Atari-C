@@ -1,0 +1,822 @@
+{
+ "0x0001_hello | main.c: TIA.colubk | A9 92 | A9 C4": {
+  "address": 61466,
+  "old": "A9 92",
+  "new": "A9 C4",
+  "before": [
+   "$F01A  A9 92     lda #$92"
+  ],
+  "after": [
+   "$F01A  A9 C4     lda #$c4"
+  ],
+  "check": "ok, no picture"
+ },
+ "0x0002_steps | main.c: g_step = 3 | A9 03 | A9 63": {
+  "address": 61476,
+  "old": "A9 03",
+  "new": "A9 63",
+  "before": [
+   "$F024  A9 03     lda #$03"
+  ],
+  "after": [
+   "$F024  A9 63     lda #$63"
+  ],
+  "check": "ok, no picture"
+ },
+ "0x0003_variables | main.c: g_lives = 3 | A9 03 | A9 63": {
+  "address": 61466,
+  "old": "A9 03",
+  "new": "A9 63",
+  "before": [
+   "$F01A  A9 03     lda #$03"
+  ],
+  "after": [
+   "$F01A  A9 63     lda #$63"
+  ],
+  "check": "ok, no picture"
+ },
+ "0x0004_bytes | main.c: g_normal = 42 | A9 2A | A9 FF": {
+  "address": 61466,
+  "old": "A9 2A",
+  "new": "A9 FF",
+  "before": [
+   "$F01A  A9 2A     lda #$2a"
+  ],
+  "after": [
+   "$F01A  A9 FF     lda #$ff"
+  ],
+  "check": "ok, no picture"
+ },
+ "0x0005_math | main.c: g_score += 10 | A9 0A | A9 64": {
+  "address": 61477,
+  "old": "A9 0A",
+  "new": "A9 64",
+  "before": [
+   "$F025  A9 0A     lda #$0a"
+  ],
+  "after": [
+   "$F025  A9 64     lda #$64"
+  ],
+  "check": "ok, no picture"
+ },
+ "0x0006_sizes | main.c: g_cold = 2 | A9 02 | A9 FC": {
+  "address": 61502,
+  "old": "A9 02",
+  "new": "A9 FC",
+  "before": [
+   "$F03E  A9 02     lda #$02"
+  ],
+  "after": [
+   "$F03E  A9 FC     lda #$fc"
+  ],
+  "check": "ok, no picture"
+ },
+ "0x0007_questions | main.c: if (g_lives == 0) | D0 05 | F0 05": {
+  "address": 61484,
+  "old": "D0 05",
+  "new": "F0 05",
+  "before": [
+   "$F02C  D0 05     bne $f033"
+  ],
+  "after": [
+   "$F02C  F0 05     beq $f033"
+  ],
+  "check": "ok, no picture"
+ },
+ "0x0008_logic | main.c: if (g_has_key && g_x == 80) | C9 50 | C9 51": {
+  "address": 61484,
+  "old": "C9 50",
+  "new": "C9 51",
+  "before": [
+   "$F02C  C9 50     cmp #$50"
+  ],
+  "after": [
+   "$F02C  C9 51     cmp #$51"
+  ],
+  "check": "ok, no picture"
+ },
+ "0x0009_loops | main.c: for (g_round = 1 | C9 0B | C9 15": {
+  "address": 61479,
+  "old": "C9 0B",
+  "new": "C9 15",
+  "before": [
+   "$F027  C9 0B     cmp #$0b"
+  ],
+  "after": [
+   "$F027  C9 15     cmp #$15"
+  ],
+  "check": "ok, no picture"
+ },
+ "0x000a_bits | main.c: g_key = g_things & HAS_KEY | 29 01 | 29 08": {
+  "address": 61492,
+  "old": "29 01",
+  "new": "29 08",
+  "before": [
+   "$F034  29 01     and #$01"
+  ],
+  "after": [
+   "$F034  29 08     and #$08"
+  ],
+  "check": "ok, no picture"
+ },
+ "0x000b_tables | g_coins+2 | 04 | 63": {
+  "address": 61594,
+  "old": "04",
+  "new": "63",
+  "before": [
+   "$F09A  04"
+  ],
+  "after": [
+   "$F09A  63"
+  ],
+  "check": "ok, no picture"
+ },
+ "0x000c_functions | main.c: points += 10; | A9 0A | A9 01": {
+  "address": 61477,
+  "old": "A9 0A",
+  "new": "A9 01",
+  "before": [
+   "$F025  A9 0A     lda #$0a"
+  ],
+  "after": [
+   "$F025  A9 01     lda #$01"
+  ],
+  "check": "ok, no picture"
+ },
+ "0x000d_files | player.c: g_lives = LIVES_START | A9 03 | A9 05": {
+  "address": 61489,
+  "old": "A9 03",
+  "new": "A9 05",
+  "before": [
+   "$F031  A9 03     lda #$03"
+  ],
+  "after": [
+   "$F031  A9 05     lda #$05"
+  ],
+  "check": "ok, no picture"
+ },
+ "0x000e_compiler | main.c: g_fast = (g_number << 3) | 0A 0A 0A | 0A 0A EA": {
+  "address": 61504,
+  "old": "0A 0A 0A",
+  "new": "0A 0A EA",
+  "before": [
+   "$F040  0A        asl a",
+   "$F041  0A        asl a",
+   "$F042  0A        asl a"
+  ],
+  "after": [
+   "$F040  0A        asl a",
+   "$F041  0A        asl a",
+   "$F042  EA        nop"
+  ],
+  "check": "ok, no picture"
+ },
+ "0x000f_frame | main.c: TIA.colubk = MY_COLOR; | A9 94 | A9 42": {
+  "address": 61545,
+  "old": "A9 94",
+  "new": "A9 42",
+  "before": [
+   "$F069  A9 94     lda #$94"
+  ],
+  "after": [
+   "$F069  A9 42     lda #$42"
+  ],
+  "check": "ok, 6 bytes of stack"
+ },
+ "0x0010_rainbow | main.c: for (g_line = 0 | C9 B4 | C9 3C": {
+  "address": 61547,
+  "old": "C9 B4",
+  "new": "C9 3C",
+  "before": [
+   "$F06B  C9 B4     cmp #$b4"
+  ],
+  "after": [
+   "$F06B  C9 3C     cmp #$3c"
+  ],
+  "check": "ok, 6 bytes of stack"
+ },
+ "0x0011_walls | g_pf1+2 | 18 | 00": {
+  "address": 61710,
+  "old": "18",
+  "new": "00",
+  "before": [
+   "$F10E  18"
+  ],
+  "after": [
+   "$F10E  00"
+  ],
+  "check": "ok, 6 bytes of stack"
+ },
+ "0x0012_sprite | g_art+5 | DB 66 | FF 42": {
+  "address": 61730,
+  "old": "DB 66",
+  "new": "FF 42",
+  "before": [
+   "$F122  DB 66"
+  ],
+  "after": [
+   "$F122  FF 42"
+  ],
+  "check": "ok, 8 bytes of stack"
+ },
+ "0x0013_place | main.c: ++g_x; | EE | CE": {
+  "address": 61653,
+  "old": "EE",
+  "new": "CE",
+  "before": [
+   "$F0D5  EE 9B 00  inc $009b"
+  ],
+  "after": [
+   "$F0D5  CE 9B 00  dec $009b"
+  ],
+  "check": "ok, 8 bytes of stack"
+ },
+ "0x0014_joystick | main.c: if (!(RIOT.swcha & JOY_LEFT) | 29 40 | 29 80": {
+  "address": 61657,
+  "old": "29 40",
+  "new": "29 80",
+  "before": [
+   "$F0D9  29 40     and #$40"
+  ],
+  "after": [
+   "$F0D9  29 80     and #$80"
+  ],
+  "check": "ok, 8 bytes of stack"
+ },
+ "0x0015_digits | main.c: g_wait = SECOND - 1; | A9 3B | A9 0E": {
+  "address": 61708,
+  "old": "A9 3B",
+  "new": "A9 0E",
+  "before": [
+   "$F10C  A9 3B     lda #$3b"
+  ],
+  "after": [
+   "$F10C  A9 0E     lda #$0e"
+  ],
+  "check": "ok, 10 bytes of stack"
+ },
+ "0x0016_banner | main.c: for (g_digit = 0 | C9 06 | C9 04": {
+  "address": 61679,
+  "old": "C9 06",
+  "new": "C9 04",
+  "before": [
+   "$F0EF  C9 06     cmp #$06"
+  ],
+  "after": [
+   "$F0EF  C9 04     cmp #$04"
+  ],
+  "check": "ok, 8 bytes of stack"
+ },
+ "0x0017_text | g_words+12 | 0A 0E 0D | 0C 0E 12": {
+  "address": 62263,
+  "old": "0A 0E 0D",
+  "new": "0C 0E 12",
+  "before": [
+   "$F337  0A 0E 0D"
+  ],
+  "after": [
+   "$F337  0C 0E 12"
+  ],
+  "check": "ok, 12 bytes of stack"
+ },
+ "0x0018_random | main.c: g_dice = Random() & 7; | 29 07 | A9 06": {
+  "address": 61799,
+  "old": "29 07",
+  "new": "A9 06",
+  "before": [
+   "$F167  29 07     and #$07"
+  ],
+  "after": [
+   "$F167  A9 06     lda #$06"
+  ],
+  "check": "ok, 10 bytes of stack"
+ },
+ "0x0019_score | main.c: ScoreAdd(PRESS_POINTS); | A9 25 | A9 99": {
+  "address": 61813,
+  "old": "A9 25",
+  "new": "A9 99",
+  "before": [
+   "$F175  A9 25     lda #$25"
+  ],
+  "after": [
+   "$F175  A9 99     lda #$99"
+  ],
+  "check": "ok, 12 bytes of stack"
+ },
+ "0x001a_effects | g_types+3 | 08 | 04": {
+  "address": 62375,
+  "old": "08",
+  "new": "04",
+  "before": [
+   "$F3A7  08"
+  ],
+  "after": [
+   "$F3A7  04"
+  ],
+  "check": "ok, 10 bytes of stack"
+ },
+ "0x001b_song | g_beats | 02 02 02 03 | 01 01 01 01": {
+  "address": 62551,
+  "old": "02 02 02 03",
+  "new": "01 01 01 01",
+  "before": [
+   "$F457  02 02 02 03"
+  ],
+  "after": [
+   "$F457  01 01 01 01"
+  ],
+  "check": "ok, 10 bytes of stack"
+ },
+ "0x001c_title | screen.c: if (!g_ready && (g_time & BLINK)) | 29 20 | 29 08": {
+  "address": 62144,
+  "old": "29 20",
+  "new": "29 08",
+  "before": [
+   "$F2C0  29 20     and #$20"
+  ],
+  "after": [
+   "$F2C0  29 08     and #$08"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x001d_ground | catcher.c: g_catcher_lane = LANE_GROUND; | A9 07 | A9 00": {
+  "address": 61818,
+  "old": "A9 07",
+  "new": "A9 00",
+  "before": [
+   "$F17A  A9 07     lda #$07"
+  ],
+  "after": [
+   "$F17A  A9 00     lda #$00"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x001e_things | lanes.c: g_fill_set = STAR_LANES; | A9 2A | A9 7F": {
+  "address": 61974,
+  "old": "A9 2A",
+  "new": "A9 7F",
+  "before": [
+   "$F216  A9 2A     lda #$2a"
+  ],
+  "after": [
+   "$F216  A9 7F     lda #$7f"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x001f_moving | g_speeds+0 | 87 | FF": {
+  "address": 63634,
+  "old": "87",
+  "new": "FF",
+  "before": [
+   "$F892  87"
+  ],
+  "after": [
+   "$F892  FF"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x0020_catcher | catcher.c: g_hop_wait = HOP_TIME; | A9 0C | A9 28": {
+  "address": 61973,
+  "old": "A9 0C",
+  "new": "A9 28",
+  "before": [
+   "$F215  A9 0C     lda #$0c"
+  ],
+  "after": [
+   "$F215  A9 28     lda #$28"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x0021_hits | catcher.c: --g_lives; | CE ?? ?? | AD": {
+  "address": 61926,
+  "old": "CE",
+  "new": "AD",
+  "before": [
+   "$F1E6  CE DB 00  dec $00db"
+  ],
+  "after": [
+   "$F1E6  AD DB 00  lda $00db"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x0022_star-catch | g_rock_sizes+1 | 00 00 01 | 06 06 06": {
+  "address": 64302,
+  "old": "00 00 01",
+  "new": "06 06 06",
+  "before": [
+   "$FB2E  00 00 01"
+  ],
+  "after": [
+   "$FB2E  06 06 06"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x0023_maze | maze.c: TIA.colupf = COLOR_WALLS; | A9 84 | A9 44": {
+  "address": 61966,
+  "old": "A9 84",
+  "new": "A9 44",
+  "before": [
+   "$F20E  A9 84     lda #$84"
+  ],
+  "after": [
+   "$F20E  A9 44     lda #$44"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x0024_runner | g_step_xs+1 | 01 | 02": {
+  "address": 63414,
+  "old": "01",
+  "new": "02",
+  "before": [
+   "$F7B6  01"
+  ],
+  "after": [
+   "$F7B6  02"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x0025_walls-stop | g_cell_bits+0 | 30 C0 C0 30 0C 03 03 0C 30 C0 | 00 00 00 00 00 00 00 00 00 00": {
+  "address": 63651,
+  "old": "30 C0 C0 30 0C 03 03 0C 30 C0",
+  "new": "00 00 00 00 00 00 00 00 00 00",
+  "before": [
+   "$F8A3  30 C0 C0 30 0C 03 03 0C 30 C0"
+  ],
+  "after": [
+   "$F8A3  00 00 00 00 00 00 00 00 00 00"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x0026_coin | coin.c: g_coins = COINS; | A9 09 | A9 01": {
+  "address": 61867,
+  "old": "A9 09",
+  "new": "A9 01",
+  "before": [
+   "$F1AB  A9 09     lda #$09"
+  ],
+  "after": [
+   "$F1AB  A9 01     lda #$01"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x0027_guard | guard.c: if (g_time & 1) | 29 01 | 29 00": {
+  "address": 62216,
+  "old": "29 01",
+  "new": "29 00",
+  "before": [
+   "$F308  29 01     and #$01"
+  ],
+  "after": [
+   "$F308  29 00     and #$00"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x0028_chase | score.c: g_lives = LIVES_START; | A9 03 | A9 09": {
+  "address": 63282,
+  "old": "A9 03",
+  "new": "A9 09",
+  "before": [
+   "$F732  A9 03     lda #$03"
+  ],
+  "after": [
+   "$F732  A9 09     lda #$09"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x0029_two-guards | g_colors+0 | 46 5A | C8 1E": {
+  "address": 64554,
+  "old": "46 5A",
+  "new": "C8 1E",
+  "before": [
+   "$FC2A  46 5A"
+  ],
+  "after": [
+   "$FC2A  C8 1E"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x002a_magic | guard.c: ScoreAdd(GUARD_POINTS); | A9 50 | A9 99": {
+  "address": 62354,
+  "old": "A9 50",
+  "new": "A9 99",
+  "before": [
+   "$F392  A9 50     lda #$50"
+  ],
+  "after": [
+   "$F392  A9 99     lda #$99"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x002b_vault-chase | g_hurries+1 | 28 | D7": {
+  "address": 65150,
+  "old": "28",
+  "new": "D7",
+  "before": [
+   "$FE7E  28"
+  ],
+  "after": [
+   "$FE7E  D7"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x002c_ship | kernel.s: lda #COLOR_SHIP | A9 9C | A9 46": {
+  "address": 61682,
+  "old": "A9 9C",
+  "new": "A9 46",
+  "before": [
+   "$F0F2  A9 9C     lda #$9c"
+  ],
+  "after": [
+   "$F0F2  A9 46     lda #$46"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x002d_shot | ship.c: g_shot_y -= SHOT_SPEED; | E9 03 | E9 01": {
+  "address": 62571,
+  "old": "E9 03",
+  "new": "E9 01",
+  "before": [
+   "$F46B  E9 03     sbc #$03"
+  ],
+  "after": [
+   "$F46B  E9 01     sbc #$01"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x002e_enemy | swarm.c: g_sky_gap = 20; | A9 14 | A9 32": {
+  "address": 62995,
+  "old": "A9 14",
+  "new": "A9 32",
+  "before": [
+   "$F613  A9 14     lda #$14"
+  ],
+  "after": [
+   "$F613  A9 32     lda #$32"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x002f_swarm | g_lane_colors+1 | 5A 5A 2A 2A CA CA | 46 46 1E 1E 9C 9C": {
+  "address": 63716,
+  "old": "5A 5A 2A 2A CA CA",
+  "new": "46 46 1E 1E 9C 9C",
+  "before": [
+   "$F8E4  5A 5A 2A 2A CA CA"
+  ],
+  "after": [
+   "$F8E4  46 46 1E 1E 9C 9C"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x0030_march | swarm.c: g_swarm_wait = (g_swarm_count + 7) >> 1; | 69 07 | 69 00": {
+  "address": 63386,
+  "old": "69 07",
+  "new": "69 00",
+  "before": [
+   "$F79A  69 07     adc #$07"
+  ],
+  "after": [
+   "$F79A  69 00     adc #$00"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x0031_hits | g_points+1 | 30 30 20 20 10 10 | 90 90 90 90 90 90": {
+  "address": 64384,
+  "old": "30 30 20 20 10 10",
+  "new": "90 90 90 90 90 90",
+  "before": [
+   "$FB80  30 30 20 20 10 10"
+  ],
+  "after": [
+   "$FB80  90 90 90 90 90 90"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x0032_bombs | bomb.c: if (g_ys[bomb] != ROW_HIDDEN || (Random() | 29 1F | 29 03": {
+  "address": 62327,
+  "old": "29 1F",
+  "new": "29 03",
+  "before": [
+   "$F377  29 1F     and #$1f"
+  ],
+  "after": [
+   "$F377  29 03     and #$03"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x0033_lives | main.c: if (TIA.cxp0fb & BOMB_TOUCHES) | 29 40 | 29 00": {
+  "address": 62575,
+  "old": "29 40",
+  "new": "29 00",
+  "before": [
+   "$F46F  29 40     and #$40"
+  ],
+  "after": [
+   "$F46F  29 00     and #$00"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x0034_saucer | saucer.c: g_pause = SAUCER_PAUSE; | A9 FA | A9 14": {
+  "address": 62813,
+  "old": "A9 FA",
+  "new": "A9 14",
+  "before": [
+   "$F55D  A9 FA     lda #$fa"
+  ],
+  "after": [
+   "$F55D  A9 14     lda #$14"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x0035_sky-swarm | bomb.c: if ((g_time & 1) && g_wave >= WAVE_TWO_BOMBS) | C9 02 | C9 00": {
+  "address": 62256,
+  "old": "C9 02",
+  "new": "C9 00",
+  "before": [
+   "$F330  C9 02     cmp #$02"
+  ],
+  "after": [
+   "$F330  C9 00     cmp #$00"
+  ],
+  "check": "ok, 16 bytes of stack"
+ },
+ "0x0036_room | room.c: TIA.ctrlpf = PLAYFIELD_MODE; | A9 31 | A9 30": {
+  "address": 61620,
+  "old": "A9 31",
+  "new": "A9 30",
+  "before": [
+   "$F0B4  A9 31     lda #$31"
+  ],
+  "after": [
+   "$F0B4  A9 30     lda #$30"
+  ],
+  "check": "ok, 6 bytes of stack"
+ },
+ "0x0037_kernel | keeper.c: TIA.nusiz0 = SIZE_KEEPER; | A9 20 | A9 25": {
+  "address": 61552,
+  "old": "A9 20",
+  "new": "A9 25",
+  "before": [
+   "$F070  A9 20     lda #$20"
+  ],
+  "after": [
+   "$F070  A9 25     lda #$25"
+  ],
+  "check": "ok, 6 bytes of stack"
+ },
+ "0x0038_joystick | keeper.c: TIA.refp0 = FACE_LEFT; | A9 08 | A9 00": {
+  "address": 61570,
+  "old": "A9 08",
+  "new": "A9 00",
+  "before": [
+   "$F082  A9 08     lda #$08"
+  ],
+  "after": [
+   "$F082  A9 00     lda #$00"
+  ],
+  "check": "ok, 8 bytes of stack"
+ },
+ "0x0039_walls | g_column_bits | 10 20 40 80 80 40 20 10 08 04 02 01 01 02 04 08 10 20 40 80 | 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00": {
+  "address": 62485,
+  "old": "10 20 40 80 80 40 20 10 08 04 02 01 01 02 04 08 10 20 40 80",
+  "new": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+  "before": [
+   "$F415  10 20 40 80 80 40 20 10 08 04 02 01 01 02 04 08 10 20 40 80"
+  ],
+  "after": [
+   "$F415  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"
+  ],
+  "check": "ok, 10 bytes of stack"
+ },
+ "0x003a_rooms | g_room_right | 01 00 00 00 00 06 | 06 00 00 00 00 06": {
+  "address": 63027,
+  "old": "01 00 00 00 00 06",
+  "new": "06 00 00 00 00 06",
+  "before": [
+   "$F633  01 00 00 00 00 06"
+  ],
+  "after": [
+   "$F633  06 00 00 00 00 06"
+  ],
+  "check": "ok, 10 bytes of stack"
+ },
+ "0x003b_items | g_start_rooms | 02 05 07 06 | 02 05 07 00": {
+  "address": 62931,
+  "old": "02 05 07 06",
+  "new": "02 05 07 00",
+  "before": [
+   "$F5D3  02 05 07 06"
+  ],
+  "after": [
+   "$F5D3  02 05 07 00"
+  ],
+  "check": "ok, 10 bytes of stack"
+ },
+ "0x003c_sharing | item.c: g_item_shown_x += KEEPER_WIDTH; | A9 08 | A9 14": {
+  "address": 61831,
+  "old": "A9 08",
+  "new": "A9 14",
+  "before": [
+   "$F187  A9 08     lda #$08"
+  ],
+  "after": [
+   "$F187  A9 14     lda #$14"
+  ],
+  "check": "ok, 10 bytes of stack"
+ },
+ "0x003d_sound | g_slides+5 | FF 01 | 01 FF": {
+  "address": 63712,
+  "old": "FF 01",
+  "new": "01 FF",
+  "before": [
+   "$F8E0  FF 01"
+  ],
+  "after": [
+   "$F8E0  01 FF"
+  ],
+  "check": "ok, 10 bytes of stack"
+ },
+ "0x003e_gates | g_openers | 00 03 | 04 03": {
+  "address": 63316,
+  "old": "00 03",
+  "new": "04 03",
+  "before": [
+   "$F754  00 03"
+  ],
+  "after": [
+   "$F754  04 03"
+  ],
+  "check": "ok, 10 bytes of stack"
+ },
+ "0x003f_crab | crab.c: TIA.nusiz1 = SIZE_CRAB; | A9 25 | A9 27": {
+  "address": 61516,
+  "old": "A9 25",
+  "new": "A9 27",
+  "before": [
+   "$F04C  A9 25     lda #$25"
+  ],
+  "after": [
+   "$F04C  A9 27     lda #$27"
+  ],
+  "check": "ok, 12 bytes of stack"
+ },
+ "0x0040_eel | eel.c: if ((g_time & 1) | 29 01 | 29 00": {
+  "address": 61923,
+  "old": "29 01",
+  "new": "29 00",
+  "before": [
+   "$F1E3  29 01     and #$01"
+  ],
+  "after": [
+   "$F1E3  29 00     and #$00"
+  ],
+  "check": "ok, 12 bytes of stack"
+ },
+ "0x0041_shots | eel.c: g_eel_health = HEALTH; | A9 03 | A9 01": {
+  "address": 61612,
+  "old": "A9 03",
+  "new": "A9 01",
+  "before": [
+   "$F0AC  A9 03     lda #$03"
+  ],
+  "after": [
+   "$F0AC  A9 01     lda #$01"
+  ],
+  "check": "ok, 12 bytes of stack"
+ },
+ "0x0042_lamp | lamp.c: TIA.colubk = ((g_time >> 2) & BRIGHTNESS) | 09 10 | 09 C0": {
+  "address": 63210,
+  "old": "09 10",
+  "new": "09 C0",
+  "before": [
+   "$F6EA  09 10     ora #$10"
+  ],
+  "after": [
+   "$F6EA  09 C0     ora #$c0"
+  ],
+  "check": "ok, 12 bytes of stack"
+ },
+ "0x0043_full-game | crab.c: if (g_room != ROOM_PIER) | C9 01 | C9 09": {
+  "address": 61469,
+  "old": "C9 01",
+  "new": "C9 09",
+  "before": [
+   "$F01D  C9 01     cmp #$01"
+  ],
+  "after": [
+   "$F01D  C9 09     cmp #$09"
+  ],
+  "check": "ok, 12 bytes of stack"
+ },
+ "0x0044_your-game | star.c: TIA.nusiz1 = SIZE_STAR; | A9 20 | A9 27": {
+  "address": 62383,
+  "old": "A9 20",
+  "new": "A9 27",
+  "before": [
+   "$F3AF  A9 20     lda #$20"
+  ],
+  "after": [
+   "$F3AF  A9 27     lda #$27"
+  ],
+  "check": "ok, 12 bytes of stack"
+ }
+}
